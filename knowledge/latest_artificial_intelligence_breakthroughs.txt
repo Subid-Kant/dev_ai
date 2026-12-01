@@ -2823,3 +2823,23 @@ Over the years, artificial intelligence has been referred to as chatbots. Natura
 For its part, artificial intelligence had spent the previous ten years learning about the digital world. Large language models can craft essays, produce software code, summarise scientific studies, and converse at increasingly higher levels of sophistication.…
 
 
+Source: https://www.nature.com/subjects/artificial-intelligence/research
+Title: Artificial Intelligence - Latest research and news | Nature
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+            the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+            Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+            and JavaScript.
+Uncover the latest and most impactful research in Artificial Intelligence. Explore pioneering discoveries, insightful ideas and new methods from leading researchers in the field.
+Sign up for the Nature Briefing newsletter — what matters in science, free to your inbox daily.
+
+
+Source: https://aws.amazon.com/security/security-bulletins/
+Title: Security Bulletins - Amazon Web Services
+AWS is the world's most comprehensive cloud, enabling organizations to accelerate innovation, reduce costs, and scale more efficiently
+Migrate to modernize → Modernize to unlock data → unlock data to run AI
+Get started with one of these featured services or browse all
+From startups to enterprises, find AWS solutions scaled to your needs. Access tailored resources, pricing models, and support levels.
+We investigate all reported security vulnerabilities affecting Amazon and AWS services, software, and products. To support our customers in prioritizing and addressing known issues, we publish Security Bulletins filtered by the following criteria:
+Learn about our practice for addressing potential vulnerabilities in any aspect of our cloud services.
+
+
