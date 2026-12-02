@@ -8702,3 +8702,39 @@ The exact relationship of BQP to P, NP, and PSPACE is not known. However, it is 
 It is suspected that BQP is a strict superset of P, meaning that problems exist that are efficiently solvable by quantum computers that are not efficiently solvable by classical computers. For instance, integer factorization and the discrete logarithm problem are in BQP and are suspected to be outside of P. On the relationship of BQP to NP, little is known except that NP problems that are not in P are in BQP (integer factorization and the discrete logarithm problem are both in NP, for example). It is suspected that 𝖭𝖯⊈𝖡𝖰𝖯; that is, it is believed that some efficiently checkable problems are not efficiently solvable by a quantum computer. A direct consequence is that BQP is disjoint from the class of NP-complete problems (if an NP-complete problem were in BQP, then it would follow from NP-hardness that all problems in NP are in BQP).[167]
 
 
+Source: https://www.x.com
+Title: X - Official Site
+By continuing, you agree to our Terms of Service, Privacy Policy and Cookie Use.
+
+
+Source: https://ads.twitter.com/getstarted?lang=pt
+Title: X Ads | Tools to fit your business needs - Twitter
+Empresa do setor de educação capitaliza no vórtex polar para gerar engajamento dos alunos
+Grande fotógrafo DJ encontra novos fãs para se comunicar
+Enviar pessoas para seu site (para efetuar compras, inscrições, etc.)
+Empresa de tecnologia conquista mais assinaturas de novos produtos no Twitter do que em qualquer outro canal
+Faça as pessoas instalarem ou interagir com seu aplicativo móvel
+Empresa do setor de educação interrompe edição do motivador tradicional com seu aplicativo móvel inovador
+Coletar e-mails de pessoas que expressam interesse em sua empresa
+Empresa B2B atinge seu canal de menor custo por lead com o Twitter
+Defina um orçamento que funcione para você e obtenha o máximo de seu investimento em marketing. Com o Twitter Ads, você é cobrado apenas pelas ações que se alinham com o objetivo de sua campanha.
+Nossas opções de segmentação preciso ajudam você a atingir mais pessoas que possam estar interessadas em seus negócios. Segmentar por:
+Acompanhe facilmente o impacto que o Twitter tem sobre seus negócios. Nossos painéis lhe fornecem as percepções de que você precisa para gerar resultados melhores.
+Quer saber mais antes de começar? Inscreva-se para receber atualizações de @TwitterSmallBiz sobre as melhores dicas para expandir seus negócios com o Twitter.
+
+
+Source: https://ads.twitter.com/ads-repository
+Title: Ads Repository - Twitter
+Explore Twitter's Ads repository for insights and tools to enhance your advertising campaigns and achieve impactful results.
+
+
+Source: https://developer.twitter.com/apitools/
+Title: X API Tools - Twitter Developer Platform
+Explore tools and resources for building, managing, and optimizing Twitter integrations using X API on the Twitter Developer Platform.
+
+
+Source: https://api.twitter.com/oauth/authenticate
+Title: Twitter
+Twitter
+
+
