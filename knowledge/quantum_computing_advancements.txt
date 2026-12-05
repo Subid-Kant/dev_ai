@@ -8738,3 +8738,26 @@ Title: Twitter
 Twitter
 
 
+Source: https://www.nature.com/collections/fbfdebihig
+Title: Advances in quantum computing - Nature
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+            the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+            Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+            and JavaScript.
+For decades, researchers have been working to turn the dream of quantum computing into reality. Today, their hard work is beginning to pay off. With applications from chemical simulation to cryptography to gene-regulatory networks, practical quantum machines could be a mere decade away.
+Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application.
+Recent breakthroughs suggest usable devices could be here in a decade.
+A string of surprising advances suggests usable quantum computers could be here in a decade.
+For now, absolutely nothing. But researchers and firms are optimistic about the applications.
+Tempted to try your hand at a new technique? These tools will help you on your way.
+Ideas once confined to debates about reality are inspiring new methods for controlling and measuring quantum systems.
+Nature
+                    
+                    (Nature)
+
+
+Source: https://www.forbes.com/sites/chuckbrooks/2026/06/13/the-quantum-frontier-how-quantum-computing-is-reshaping-our-future/
+Title: The Quantum Frontier: How Quantum Computing Is Reshapin…
+Jun 13, 2026 · Advances in recent years suggest we are entering the Quantum Frontier Era. National security, science, …
+
+
