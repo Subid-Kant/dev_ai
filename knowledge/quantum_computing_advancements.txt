@@ -8766,3 +8766,34 @@ Title: Login | Care Coordinators by Quantum Health
 We're Here to Make Patient Care Simpler Welcome to the Quantum Health provider resource portal. Here you can check the status …
 
 
+Source: https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026
+Title: 7 of the most notable advances in quantum computing in 2026
+Pick the engineering stories that matter and get them in your inbox.
+Access expert insights, exclusive content, and a deeper dive into engineering and innovation all with fewer ads or a completely ad-free experience.
+Access expert insights, exclusive content, and a deeper dive into engineering and innovation all with fewer ads or a completely ad-free experience.
+Researchers corrected quantum errors in real time, entangled photons on demand, and lowered projected computing costs.
+Quantinuum decoded errors mid-calculation and used the results in real time.
+A semiconductor chip generated entangled photons on demand.
+A quantum processor simulated a real magnet, with results checked against measurements.
+Quantum computing researchers reported advances in 2026 that address some of the biggest obstacles to building useful machines. One team decoded errors while a calculation was running. Another generated entangled photons on demand, and a third used a quantum processor to model the behavior of a real magnet.
+Several of these advances rely on logical qubits, which encode information across physical qubits so errors can be detected or corrected. Here are seven breakthroughs and what each one achieved.
+On December 2, Quantinuum reported that its 98-qubit Helios processor had run a fault-tolerant computation with help from an NVIDIA GPU. The experiment used an error-correcting code that encodes eight logical qubits in 30 physical qubits.
+The GPU interpreted measurements from the processor while the calculation was still running. That timing matters because some operations depend on earlier measurement results. The decoder returned its answers quickly enough for Helios to use them to decide what to do next.
+Sparrow Quantum and its collaborators used a single electron in a semiconductor chip to generate a sequence of entangled photons on demand. The team reported on December 2 that key measures of spin control and optical performance reached at least 90 percent in the same device.
+Light-based quantum computers rely on groups of entangled photons to carry out calculations. Producing those groups on demand could reduce the number of photon sources engineers need to build a larger system.
+Researchers used 78 qubits on IBM’s Nighthawk r2 processor to collect a million samples in 22 seconds, according to a preprint revised on November 27. They repeatedly ran quantum circuits and recorded their outputs, a benchmark known as random-circuit sampling.
+The authors estimated that reproducing those samples with a specific classical simulation method would take far longer. The comparison applies to that benchmark, and the classical runtime was calculated from a model.
+In a November preprint, Google DeepMind and Google Quantum AI described how teams of AI agents designed more efficient quantum circuits. The researchers used a mathematical proof tool to check that the redesigned circuits still performed the intended calculations.
+For one calculation related to fusion research, the redesign cut the estimated computing cost by a factor of 11.8. It also lowered the estimated number of error-corrected qubits required from 5,650 to 4,338. Those figures describe what a future machine would need to run the circuit.
+In October, Quantinuum reported that its Helios processor reached an estimated five uncorrectable memory errors per million rounds of error checking. The team tested three versions of an error-correcting code, each offering stronger protection than the previous one.
+Each step cut the logical memory error rate by about a factor of 12 on average. The result shows how adding protection can help a quantum system hold information reliably through more rounds of error checking.
+Researchers used IonQ’s 36-qubit Forte Enterprise processor to model how a chain of 36 spins in a magnetic material responds to a changing magnetic field. The October preprint described how they compressed the circuits to 420 two-qubit gates for each sampled point in the simulation after the initial state.
+The team checked the reconstructed magnetic response against classical simulations and neutron-scattering measurements, giving it a way to assess how well the calculation captured the material’s behavior.
+In September, Infleqtion reported that its neutral-atom Sqale processor had entangled 30 logical qubits in a single circuit. The experiment used 80 physical qubits and about 1,000 physical operations.
+The milestone addresses a practical scaling problem. A quantum processor has a limited supply of physical qubits, and encoding each logical qubit uses some of them. Packing 30 logical qubits into 80 physical ones shows how researchers can make more of the available hardware.
+The next test is whether researchers can bring these capabilities together on one machine.
+A useful quantum computer will need to hold information through long calculations, correct errors as they occur, and run algorithms within the limits of its hardware. Independently verifiable calculations on scientific problems would show how far these advances can take it.
+Renews at $41.99/year after the first year. Cancel anytime.
+Atharva Gosavi is a technology writer at Interesting Engineering with an academic background in electronics and telecommunications and postgraduate qualifications in media and entertainment. His reporting explores emerging technologies, engineering innovations, and their practical applications across industries and everyday life. Having previously written about both sports and technology, Atharva combines his technical education with journalism to explain how new developments in science and engineering are shaping modern society.
+
+
