@@ -8797,3 +8797,167 @@ Renews at $41.99/year after the first year. Cancel anytime.
 Atharva Gosavi is a technology writer at Interesting Engineering with an academic background in electronics and telecommunications and postgraduate qualifications in media and entertainment. His reporting explores emerging technologies, engineering innovations, and their practical applications across industries and everyday life. Having previously written about both sports and technology, Atharva combines his technical education with journalism to explain how new developments in science and engineering are shaping modern society.
 
 
+Source: https://phys.org/news/2026-11-advances-quantum-harnesses.html
+Title: Research advances quantum computing that harnesses speed of light
+You'll get both, from Phys.org. Want other sites, topics, or just one? Choose them
+                in a free Science X account — sign up with
+                the same address.
+This site is protected by reCAPTCHA and the Google
+    Privacy Policy and
+    Terms of Service apply.
+Check your inbox. We sent a confirmation link to .
+            Open it to start your newsletters.
+Notable science stories in this browser. No account needed.
+Phys.org can't send alerts until you allow them in your browser.
+One account for Phys.org, Medical Xpress and Tech Xplore.
+        Learn more
+By continuing with Google, Facebook or Apple, you agree to the
+        Terms of Use.
+edited by 
+													Lisa Lock, 																								reviewed by Andrew Zinin
+This article has been reviewed according to Science X's 
+														editorial process
+														and policies.
+														Editors have highlighted
+														the following attributes while ensuring the content's credibility:
+Silicon nitride defects enabled room-temperature single-photon emission with controlled source placement. A proof-of-concept switch used a single photon to trigger an electron avalanche and modulate light. Machine learning predicted spectral diffusion, enabling anticipatory control that reduced spectral shifts by up to 20-fold in the systems tested.
+This summary was automatically generated using AI.
+												Full disclaimer
+Quantum computers have the potential to perform calculations more quickly than supercomputers, but they could be even faster and more energy-efficient if they were built with photons as their basic units, called qubits.
+Challenges remain, however, in fabricating the chips that allow photons to function as qubits in circuits. Purdue University engineers have developed potential solutions to several major issues with building these chips, known as quantum photonic integrated circuits, on a large scale.
+A qubit is a quantum version of a "bit" that a conventional computer uses to process information as zeros and ones. Whereas bits can only take the state of zero or one at a time, a qubit represents both zero and one simultaneously through a phenomenon called superposition, greatly expanding the amount of information processed.
+Photons, the smallest possible particles of light, have several advantages over other quantum particles that could be used for building qubits. For example, individual photons would enable qubits to move through the gates of a circuit at the speed of light, transferring data faster and minimizing delays in algorithm performance. Since photons aren't easily disturbed by heat or other changes in their surroundings, they can also offer qubits stability at room temperature. Other types of qubits require supercold temperatures to operate, consuming more energy.
+Quantum photonic integrated circuits can work with a small number of qubits, but to perform practical calculations, quantum computers would need hundreds if not thousands of qubits, a scale that is not yet possible with these chips.
+"Single photons are the building blocks of quantum photonics. The biggest challenges in scaling up a quantum photonic integrated circuit have to do with creating good single-photon sources," said Vladimir Shalaev, the Bob and Anne Burnett Distinguished Professor in Electrical and Computer Engineering.
+Shalaev and Alexandra Boltasseva lead work in Purdue's Elmore Family School of Electrical and Computer Engineering, Birck Nanotechnology Center and the Purdue Quantum Science and Engineering Institute on key challenges with building quantum photonic integrated circuits. Their past discoveries on how to manipulate light on the nanoscale have been foundational to the fields of photonics and optics. For multiple years, they have each been recognized on the Clarivate Highly Cited Researchers list for work ranking in the top 1% of citations in the Web of Science.
+Boltasseva, the Ron and Dotty Garvin Tonjes Distinguished Professor in Electrical and Computer Engineering, also was featured on last year's Quantum 100 list as part of the United Nations-designated International Year of Quantum Science and Technology.
+One of the difficulties with building a quantum photonic integrated circuit is generating one photon at a time to take the form of a qubit.
+In 2021, Shalaev and Boltasseva published a study in Science Advances demonstrating a way to emit single photons using silicon nitride, a material that has become the industry standard for constructing quantum photonic platforms.
+But the process the industry has been using for photon emission, called spontaneous parametric down-conversion, generates single photons inconsistently and with low efficiency.
+The method Shalaev and Boltasseva's team developed emits exactly one photon at room temperature from dozens of locations on a silicon nitride platform every time a laser beam shoots through it.
+The sources of photon emission are modifications to atomic structure, called "defects," that the researchers created within the platform. These atomic defects limit light emission to a single photon at a time.
+Shalaev and Boltasseva have also since shown in a study presented at the 2022 Conference on Lasers and Electro-Optics that they can control the placement and number of defects by embedding them in nanosized pillars on the silicon nitride platform, which would allow the platform to be manufactured more uniformly for use in a quantum photonic integrated circuit.
+Discover the latest in science, tech, and space with over 100,000 subscribers who rely on Phys.org for daily insights.
+        Sign up for our free newsletter and get updates on breakthroughs,
+        innovations, and research that matter—daily or weekly.
+This site is protected by reCAPTCHA and the Google
+    Privacy Policy and
+    Terms of Service apply.
+Another issue Shalaev and Boltasseva are tackling is that single photons don't readily interact with each other, making them hard to control on a chip using switches.
+In a conventional computer, switches called transistors toggle bits between zero and one states to process information. Similarly, switches in a quantum photonic integrated circuit would enable photons to act as qubits.
+Shalaev and Boltasseva's research team reported in a Nature Nanotechnology paper last year that they built a switch capable of operating on the level of single photons.
+The proof-of-concept switch adapts a mechanism that the industry has used to modulate light with another high-intensity light beam for applications such as fiber-optic communications. This mechanism, called optical nonlinearity, allows a "control" light beam to interact with a "probe" beam but at power levels that would be too high to work with single photons.
+With the Purdue-developed method, a single photon from the control beam strikes silicon, creating an electron that then triggers an avalanche of electrons. This avalanche alters how light passes through a material, which also changes its refractive index, a property that controls light propagation. Changing silicon's refractive index allows the probe beam to pass through the device only when a single photon starts the electron avalanche process, effectively allowing the photon to switch the beam on and off.
+Even though qubits based on photons would be less affected by their surroundings, a single disturbance could still cause qubits to fall out of superposition or entanglement, creating errors in a quantum computer's calculations.
+This kind of disturbance is called decoherence. Purdue electrical and computer engineering professor Alexander Kildishev and Purdue graduate student Pranshu Maan led a team that included Shalaev and Boltasseva in demonstrating an approach that could make it possible to prevent decoherence by anticipating it before it happens. The team published findings in Nature Communications in May this year.
+"Decoherence is seemingly random, but in fact there is a certain pattern that can be recognized. This study takes an important step in identifying such a pattern using machine learning," Boltasseva said.
+The team found through statistical-physics analysis that the way decoherence happens over time presents a pattern. They then used machine learning to validate that these patterns have information that could be predicted. The researchers turned these components into a framework that learns and could anticipate the dynamics of a quantum system, which would then enable proactive control of decoherence rather than only responding to it after it occurs.
+With this framework, the researchers demonstrated a way to predict and reduce one of the major causes of decoherence, called spectral diffusion. This phenomenon happens when an emitted photon shifts across the electromagnetic spectrum due to disorder that naturally happens in the surrounding environment, changing the photon's frequency and therefore its energy level. Because superposition only works if all photons in a quantum system are indistinguishable from one another, a change in a single photon's energy level would cause superposition to fall apart.
+The researchers discovered that spectral shifts retain a memory of how an emitted photon's frequency has wandered over time, revealing a predictable temporal pattern. The team developed an algorithm with a built-in memory mechanism and trained it on data from individual quantum emitters to predict future spectral shifts. Using these predictions, they showed that an anticipatory-control approach could reduce spectral shifts by as much as 20-fold in the quantum systems studied.
+Just being able to predict decoherence could have a big impact on a quantum computer's performance.
+"You can't get rid of decoherence—it's the law of nature that everything fluctuates. But if you recognize the pattern of decoherence and learn how to control it, then you can minimize it," Shalaev said.
+"Let's say you need a hundred qubits to run a quantum algorithm, but typically far more than that, say 10,000 qubits, to deal with errors caused by decoherence. If I minimize those errors somehow, then the number of qubits needed to run my algorithm would also be minimized."
+In principle, this approach could lay the foundation for making it possible to anticipate decoherence across multiple quantum systems, which is needed for building the scalable quantum architecture that quantum computers would use. Those predictions could then be combined with active tuning to keep different emitters more closely aligned, improving the indistinguishability and synchronization of the photons they generate.
+Next, the team plans to use tools from statistical physics to extract the hidden properties of a quantum system's fluctuating environment from its measured dynamics. These physical insights will be incorporated into machine-learning models to improve their ability to predict decoherence. The team will also investigate whether the models can identify the microscopic processes responsible for spectral shifts, with the long-term goal of predicting and suppressing decoherence before it significantly disrupts the quantum state.
+Pranshu Maan et al., Anticipating decoherence in quantum systems, Nature Communications (2026). DOI: 10.1038/s41467-026-72829-3
+Journal information:
+Nature Communications
+
+
+
+
+,  
+																											Nature Nanotechnology
+
+
+
+
+,  
+																											Science Advances
+Provided by
+																											Purdue University
+BA art history, MA material culture. Former museum editor, paramedic, and transplant coordinator. Editing for Science X since 2021.
+                                                                    
+Full profile →
+Master's in physics with research experience. Long-time science news enthusiast. Plays key role in Science X's editorial success.
+                                                                    
+Full profile →
+Use this form if you have come across a typo, inaccuracy or would like to send an edit request for the content on this page.
+											For general inquiries, please use our  contact form.
+											For general feedback, use the public comments section below (please adhere to guidelines).
+Please select the most appropriate category to facilitate processing of your request
+This site is protected by reCAPTCHA and the Google
+    Privacy Policy and
+    Terms of Service apply.
+Thank you for taking time to provide your feedback to the editors.
+Your feedback is important to us. However, we do not guarantee individual replies due to the high volume of messages.
+Your email address is used only to let the recipient know who sent the email. Neither your address nor the recipient's address will be used for any other purpose.
+											The information you enter will appear in your e-mail message and is not retained by Phys.org in any form.
+Get weekly and/or daily updates delivered to your inbox.
+					You can unsubscribe at any time and we'll never share your details to third parties.
+This site is protected by reCAPTCHA and the Google
+    Privacy Policy and
+    Terms of Service apply.
+We keep our content available to everyone.
+                    Consider supporting Science X's mission by getting a premium account.
+The latest engineering, electronics and technology advances
+The most comprehensive sci-tech news coverage on the web
+This site is protected by reCAPTCHA and the Google
+    Privacy Policy and
+    Terms of Service apply.
+
+
+Source: https://www.quantamagazine.org/new-advances-bring-the-era-of-quantum-computers-closer-than-ever-20260403/
+Title: New Advances Bring the Era of Quantum Computers Closer Than Ever
+An editorially independent publication supported by the Simons Foundation.
+Create a reading list by clicking the Read Later icon next to the articles you wish to save.
+Popular
+                                    Searches
+Click to tell Google to prioritize Quanta and see more of the best coverage of science and math in your search and AI results.
+Some 30 years ago, the mathematician Peter Shor took a niche physics project — the dream of building a computer based on the counterintuitive rules of quantum mechanics — and shook the world.
+Shor worked out a way for quantum computers to swiftly solve a couple of math problems that classical computers could complete only after many billions of years. Those two math problems happened to be the ones that secured the then-emerging digital world. The trustworthiness of nearly every website, inbox, and bank account rests on the assumption that these two problems are impossible to solve. Shor’s algorithm proved that assumption wrong.
+For 30 years, Shor’s algorithm has been a security threat in theory only. Physicists initially estimated that they would need a colossal quantum machine with billions of qubits — the elements used in quantum calculations — to run it. That estimate has come down drastically over the years, falling recently to a million qubits. But it has still always sat comfortably beyond the modest capabilities of existing quantum computers, which typically have just hundreds of qubits.
+However, two different groups of researchers have just announced advances that notably reduce the gap between theoretical estimates and real machines. A star-studded team of quantum physicists at the California Institute of Technology went public with a design for a quantum computer that could break encryption with only tens of thousands of qubits and said that it had formed a company to build the machine. And researchers at Google announced that they had developed an implementation of Shor’s algorithm that is ten times as efficient as the best previous method.
+Neither company has the hardware to break encryption today. But the results underscore what some quantum physicists had already come to suspect: that powerful quantum computers may be years away, rather than decades. “If you care about privacy or you have secrets, then you better start looking for alternatives,” said Nikolas Breuckmann, a mathematical physicist at the University of Bristol, who did not work on either of the papers.
+While the new results may provide a jolt for the policymakers and corporations that guard our digital infrastructure, they also signal the rapid progress that physicists have made toward building machines that will let them more thoroughly explore the quantum world.
+“We’re going to actually do this,” said Dolev Bluvstein, a Caltech physicist and CEO of the new company, Oratomic.
+Bluvstein and his collaborator Madelyn Cain came to Caltech last summer with a simple question: What is the smallest quantum computer one could imagine building that would have the juice to, say, hack a Bitcoin wallet? Finding the answer would require them and their new colleagues to project where two major trends in quantum computing might collide.
+Madelyn Cain (left) and Dolev Bluvstein asked themselves: What is the smallest quantum computer one could imagine creating that could hack something like a Bitcoin wallet?
+The first trend was the rise of a flexible new type of qubit: the neutral atom.
+Over the last decade, physicists have refined their ability to suspend dozens, hundreds and, more recently, thousands of neutral atoms in laser beams and arrange them as they like. Other qubits, such as the superconducting circuits championed by Google and IBM, operate much more quickly but sit locked in place, like traditional transistors.
+Bluvstein and Cain had been working in the lab of the Harvard physicist Mikhail Lukin, where they arranged for 280 neutral atoms to run sophisticated quantum algorithms in 2023. Soon afterward, a group led by Manuel Endres at Caltech set a record when it demonstrated the ability to manipulate 6,100 neutral atoms at once, although it did not perform any calculations with them.
+The second quantum trend was an increase in the potency of error correcting codes.
+Qubits of any sort are extremely error-prone, and computing with them will require constant vigilance. The gold-standard protocol for error correction is called the surface code. You lay qubits out in a rectangular grid, with each one linked to its neighbor, and use the whole block to store one virtual qubit of information. Then, when some of the real qubits go haywire, the virtual qubit stays protected long enough for you to find and fix the rogue qubits. The surface code is completely reliable and thoroughly understood, but it would take thousands of real qubits to create one reliable virtual qubit. And the virtual qubits are the ones you need to perform an accurate calculation.
+Mikhail Lukin’s lab arranged for 280 neutral atoms to run sophisticated quantum algorithms in 2023. From left: Simon Evered, Sophie Li, Alexandra Geim, Mikhail Lukin, Dolev Bluvstein and Markus Greiner.
+But over the last few years, physicists have found a way to dramatically reduce the number of real qubits they need to create the virtual ones, using quantum “low-density parity-check” (qLDPC) codes. The codes are tricky because they require linking up the real qubits to other real qubits that are far away in the array, as opposed to just their neighbors. But in return, they let you pack many more virtual qubits into an array of a given size. Neutral atoms are a natural fit for these codes, because physicists can freely move one atom across an array to meet a distant atom.
+Bluvstein and Cain’s question about the simplest code-cracking quantum computer became a challenge: How far could the Caltech physicists tailor qLPDC codes to the neutral atom technology? They started working with Qian Xu, an expert in those codes; Robert Huang, an expert in quantum theory and machine learning; and Endres, for experimental feedback. John Preskill, a senior theoretical physicist at the university with a long history in the field of quantum error correction, advised the group.
+These funky new qLDPC codes come in many forms, and choosing which one to use typically involves a tradeoff. Some are efficient, in that each virtual qubit doesn’t require many real qubits; others are effective, in that they can withstand many simultaneous errors.
+But small tweaks can lead to big changes in performance. Breuckmann, who has done pioneering work on qLDPC codes, likens it to cooking: Sometimes a pinch of just the right ingredient can go a long way. The team knew that the key to a smaller, more powerful quantum computer would be finding a code that balanced both virtues. Xu identified a particularly promising recipe, and Huang set off to perfect it.
+Huang and his students recruited a large language model (LLM) designed by mathematicians to help. They gave it a mathematical description of qLDPC codes and set it loose. Eventually it came back with a code efficient enough to make one virtual qubit from just four atoms and effective enough to withstand 20 to 24 catastrophic errors. (By contrast, an earlier high-performing qLDPC code needed 12 real qubits for each virtual qubit and could handle up to 12 catastrophic errors.) The LLM also found an efficient decoder, an algorithm for figuring out what kinds of errors have occurred and devising a plan to correct them.
+In 2018, researchers in Paris demonstrated their ability to maneuver neutral atoms by arranging a swarm of atoms in the shape of the Eiffel Tower.
+With a superior code and decoder in hand, Cain, Xu, and Huang developed ways to pull off the intricate manipulations of the real qubits required to perform calculations, all while keeping them protected. The team assembled a string of protocols and made its best estimates for how fast it would execute them. Finally, the researchers simulated their design to see how well it would run Shor’s algorithm.
+“We put together a lot of things,” Preskill said. “When you do it right, the answer turns out to be surprisingly encouraging.”
+The team members simulated different atomic arrays to get a sense of how fast each size could crack the two main encryption schemes, called Rivest–Shamir–Adleman (RSA) and elliptic curve cryptography (ECC). They concluded that they would be able break the common form of RSA in about a century using 10,000 atoms. Using 100,000 atoms, however, it would take only three months. The team found that the easier-to-crack ECC encryption, which is also widely used, would be overcome by an array of 10,000 atoms in about three years, or to 26,000 atoms in a few days.
+At the same time the Caltech team was designing its dream machine, researchers at Google led by Craig Gidney were continuing work they had done for years, coming up with ever more efficient ways of executing Shor’s algorithm. In 2019, Gidney and a collaborator detailed a quantum program that could break RSA encryption in eight hours with 20 million qubits. Last year, he came up with a way of doing it with fewer than a million qubits.
+In Mikhail Lukin’s lab at Havard, physicists manipulate qubits made of atoms with finely controlled laser beams.
+In a white paper posted the same day as the Caltech paper, Gidney and his collaborators announced that they had developed a new quantum procedure specifically for breaking ECC that was at least 10 times as efficient than previous procedures. They estimated that most cryptocurrencies would yield in minutes to a machine with fewer than 500,000 qubits.
+“That tenfold reduction in the actual space-time cost of elliptic curve code breaking is hugely significant,” said Jeff Thompson, a physicist at Princeton University and CEO of the neutral atoms startup Logiqal.
+Google’s efficient implementation of Shor’s algorithm and Caltech’s new protocol suggest that smaller quantum computers will be able to pull off bigger feats than many researchers had realized. They also mark a turning point at which researchers are beginning to conceal crucial details that competitors or bad actors might find useful. For the first time, Google described their work using a “zero knowledge proof,” a technique for revealing that a program works without revealing exactly how it works.
+Robert Huang used a large language model to create a qLDPC code efficient enough to make one virtual qubit from only four atoms.
+Given the rapid quantum progress, physicists say that switching out RSA and ECC for new cryptographic schemes that quantum computers can’t break is essential. In 2024, the National Institute of Standards and Technology published new codes that can keep secrets safe from both classical and quantum computers. And the U.S. government has laid out a plan to completely switch to these new codes by 2035. But some researchers believe that key players may need to act more quickly. Google, for instance, recently announced that it aims to stop relying on RSA and ECC by 2029.
+“If you were thinking about when you were going to do a post-quantum crypto transition, you should not be waiting any longer,” Thompson said. “This is the time to do it.”
+Opinions range on how plausible it will be for Oratomic to build a quantum computer as formidable as the one the physicists have described on paper. To one leader of neutral atom computing, the Caltech team’s projections are not particularly surprising. “They are broadly in line with what we and others have estimated,” said Lukin of Harvard, a founder of the neutral atom startup QuEra Computing. “But in these resource estimates details matter and it is important to work them out carefully.”
+“We just have to build these machines and see if they work,” said John Preskill.
+And a few key details remain vague — notably error correction steps crucial to the Caltech team’s rosiest projections — making it hard for external researchers to fully evaluate their claims.
+Other researchers question some of the team’s mechanical expectations. For example, the Caltech group made “aggressive assumptions about the speed of operations they can do,” Thompson said. The group claims in its paper that the machine will eventually be able pull off the entire error correction process — check for errors, interpret what it finds, fix the errors, replace any atoms that have gone astray, and prepare to do it all over again — once every millisecond.
+The machine would also have to keep up that cadence of error correction for days or even weeks while a computation runs, a feat no group has accomplished. “I’d like to see a demonstration on a smaller scale, say, 100 or 1,000 qubits,” said Mark Saffman, a physicist at the University of Wisconsin-Madison and chief scientist for quantum information at Infleqtion, another neutral atom startup. “Show me that you can do a million rounds or something.”
+The Caltech team knows its plan is ambitious and that integrating all the parts it has in mind will require a tremendous engineering and technological effort. At the same time, the physicists don’t see any insurmountable obstacles. “We just have to build these machines and see if they work,” Preskill said.
+If any group succeeds at building a quantum computer that can realize Shor’s algorithm, it will mark the end an era — specifically, the “Noisy Intermediate Scale Quantum” era, as Preskill dubbed the pre-error-correction period in a 2018 paper. Each researcher has a vision for what to pursue first with a machine in the new “fault-tolerant” era.
+Huang said he would start by running Shor’s algorithm, just to prove that the device works. After that, he said he would try to use it to speed up machine learning — an application to be detailed in coming work.
+Most of the architects building quantum computers, whether at Oratomic or other startups, are physicists at heart. They’re interested in physics, not cryptography. Specifically, they’re interested in all the things a computer fluent in the language of quantum mechanics could teach them about the quantum realm, such as what sort of materials might become superconductors even at warm temperatures. Preskill, for his part, would like to simulate the quantum nature of space-time.
+The Caltech group knows it has years of work ahead before any of its dreams have a chance of coming true. But the researchers can’t wait to get started. “Pick a cooler life quest than building the world’s first quantum computer with your friends!” said a jubilant Bluvstein, reached by phone shortly before their paper went live, before rushing off to celebrate.
+Get highlights of the most important news delivered to your email inbox
+Quanta Magazine moderates comments to facilitate an informed, substantive, civil conversation. Abusive, profane, self-promotional, misleading, incoherent or off-topic comments will be rejected. Moderators are staffed during regular business hours (New York time) and can only accept comments written in English.
+We’ll email you instructions to reset your password
+
+
