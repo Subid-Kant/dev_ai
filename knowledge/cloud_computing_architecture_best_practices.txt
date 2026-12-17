@@ -2391,3 +2391,26 @@ Title: Microsoft OneDrive: AI Online Free Cloud Storage & File Sharing
 Store, share, and back up files and photos with Microsoft OneDrive. Get free, secure online cloud storage, file sharing, and AI …Read more
 
 
+Source: https://www.cloudflare.com/en-gb/
+Title: Connect, protect, and build everywhere | Cloudflare
+One platform for your apps, agents, and workforce.
+Build, secure, and scale without managing infrastructure.
+One smart network for workloads + security — close to users, close to data.
+Smart Placement moves your Worker closer to your data for optimized end-to-end latency.
+Faster for 95% of round trips by running Workers near your backend, not you.
+95% of the world’s Internet-connected population is reached by Cloudflare within 50ms.
+Security, connectivity, and code run in 335+ cities around the world, within 50ms of 95% of the world's population.
+Our network is close to your users, applications, and sites. It optimizes all your traffic from source to destination for low latency.
+Duncan Davidson, VP of Developer Productivity, Shopify
+Everything needed tobuild secure, performant applications
+One stack of security and performance for every site — same DDoS mitigation, same global CDN, same network at every tier. You only pay for the depth your site needs.
+Connect and secure users, devices, and data on one Zero Trust platform. The first 50 employees are on us — scale to thousands at a flat per-user rate.
+Never pay for idle time waiting for slow APIs, LLMs, or humans. Cloudflare charges only for compute, not wall time, even during long agent workflows or hibernating WebSockets.
+Easy to use for both startups and the world’s largest enterprises.
+Git, GitHub Actions, VS Code, and any framework. No proprietary tools or vendor lock-in.
+Whether you're shipping code, securing employees, or connecting branches, it all runs on the same global network — managed from one dashboard, billed as one platform.
+DDoS protection, WAF, bot management, and Zero Trust controls are built into the network and run on every request from day one.
+Build, deploy, and govern AI agents on the same network. Secure MCP portals, identity-aware access, and built-in inference make production AI a one-step deploy.
+Join thousands of developers who've eliminated infrastructure complexity and deployed globally with Cloudflare. Start building for free — no credit card required.
+
+
