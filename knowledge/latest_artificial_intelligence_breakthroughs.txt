@@ -3602,3 +3602,35 @@ The Steam Controller Auto-Charge is an innovative open-source web application de
 Mistral AI has announced the release of Leanstral 1.5, a specialized open-source model designed to advance formal verification in the Lean 4 programming language. Released under the Apache-2.0 license, the model features 6 billion active parameters out of a total 119 billion, balancing computational efficiency with high-level reasoning. Leanstral 1.5 has demonstrated exceptional performance, saturating the miniF2F benchmark and solving 587 out of 672 PutnamBench problems. Beyond theoretical benchmarks, the model has proven its practical utility in agentic proof engineering by identifying five previously unknown bugs in real-world open-source repositories. Trained through a rigorous three-stage process including reinforcement learning with CISPO, Leanstral 1.5 is now available via Hugging Face and a free API, aiming to democratize access to rigorous formal methods for developers and researchers.
 
 
+Source: https://www.foxnews.com/?msockid=05c8bd7be4ac69411722a54fe58668f2
+Title: Fox News - Breaking News Updates | Latest News Headlines | Photos ...
+This material may not be published, broadcast, rewritten, or redistributed.
+                ©2026 FOX News Network, LLC. All rights reserved. Quotes displayed in real-time or
+                delayed
+                by at least 15 minutes. Market data provided by Factset. Powered
+                and implemented by FactSet
+                  Digital Solutions. Legal Statement. Mutual Fund and
+                ETF data provided by LSEG.
+Fox Business Channel
+                                    
+Pay TV Login Required
+Fox Nation
+                                    
+Subscription Required
+FOX Weather
+                                    
+Free to Watch
+Fox Radio
+                                    
+Free to Listen
+OutKick
+                                    
+Free to Watch
+This material may not be published, broadcast, rewritten, or redistributed.
+        ©2026 FOX News Network, LLC. All rights reserved. Quotes displayed in real-time or delayed by
+        at least 15 minutes. Market data provided by Factset. Powered and
+        implemented by FactSet Digital
+          Solutions. Legal Statement. Mutual Fund and ETF data
+        provided by LSEG.
+
+
