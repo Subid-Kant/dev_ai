@@ -2701,3 +2701,84 @@ This material may not be published, broadcast, rewritten, or redistributed.
         provided by LSEG.
 
 
+Source: https://www.startpage.com/privacy-please/privacy-advocate-articles/how-startpages-private-search-engine-protects-your-personal-data
+Title: How Startpage’s private search engine protects you
+Author:
+                        
+                            Dan Arel
+How does a private search engine keep your search and browsing history private? Dan Arel explains how Startpage’s privacy-protecting features set it apart from the competition.
+For many people who have decided to switch from a non-privacy respecting search engine to one that respects your privacy such as Startpage, many questions still remain about just how private those searches can be, but also how can the quality of these alternatives compete? Great questions!
+A true private search engine keeps your online activity private by not logging your personal information. To learn how to spot the differences between top private search engines and actually determine if it’s really private, check out my comparison of Startpage, DuckDuckGo, and Mojeek. But, the truth is many private search options often fall short on results.
+However, you don’t have to give up great results. What sets Startpage apart from the rest is that they give you what is arguably the best search results: Google but completely anonymous. Neither Startpage, Google, or even your ISP know who you are or what you’re searching for. Startpage even goes further than other privacy-respecting search engines in keeping you anonymous while you search and browse.
+When you visit Startpage, your IP address is changed in their system to 0.0.0.0 while many other private search engines only mask part of your IP, usually the last three digits. While masking part of your IP address is helpful in protecting your privacy, it does leave a small trace behind that can be pieced together. Your IP address is uniquely identifiable so the less of it someone has, the better.
+Most browsers today come with a feature called Incognito Mode, or Private Mode which allows you to open a browser that doesn’t remember your history or login information but also gives users a false sense of privacy. Everything you do online in this mode is still trackable by non-private search engines or any other site you visit. Only a search engine like Startpage offers complete privacy no matter what browser mode you are in.
+While searching in private is great, once you click a link and leave the site, you’re now in the hands of the privacy policy and tracking apps being used by that website. Only Startpage offers Anonymous View which allows you to visit a website with complete anonymity by redirecting you through a firewall meaning that your IP is masked, your browser fingerprint is hidden, and your location is hidden. Anonymous View lets your search go one step further and offers protection when you leave the search results.
+Startpage makes searching the web and viewing results truly private. However, Startpage is just one piece of the privacy puzzle, and the most important piece of that puzzle is you. But you’re not alone, there are guides right on this blog that will help you better secure your iOS or Android device, choose the right browser, or make sure the settings on your Mac are properly set up for privacy.
+When it comes to privacy, the more you know the better, so follow Startpage on social media, subscribe to our newsletter, and read the Privacy Please blog to continue learning more about how Startpage can help you achieve privacy online.
+Dan Arel is a privacy and digital rights activist, founder and curator of ThinkPrivacy.ch, as well as an award-winning journalist, and best-selling author. His work has appeared in the Huff Post, OpenSource, Hacker Noon, Time Magazine, and more. You can follow him on Twitter @danarel.
+The views expressed in this article are those of the author and do not necessarily reflect those of Startpage.
+Bots send huge numbers of fake searches to Startpage every day. This post explains how…
+Startpage turned 20 in June. We forgot to mention it at the time, but on…
+Learn more about how to be private online. Visit our privacy blog.
+
+
+Source: https://www.startpage.com/
+Title: Startpage
+Quality search results without tracking, profiling, or storing personal information.
+Results based on your query, not your search history.
+
+
+Source: https://www.startpage.com/en/
+Title: Private Search Engine. No Tracking. No Search History. - Startpage
+Quality search results without tracking, profiling, or storing personal information.
+Results based on your query, not your search history.
+
+
+Source: https://www.startpage.com/en/anonymous-view/
+Title: Anonymous View by Startpage
+This page cannot function without javascript. Please enable javascript and reload the page.
+Diese Seite kann ohne Javascript nicht funktionieren. Bitte aktivieren Sie JavaScript und laden Sie die Seite neu.
+Esta pÃ¡gina no puede funcionar sin javascript. Habilite javascript y vuelva a cargar la pÃ¡gina.
+Denne side kan ikke fungere uden javascript. AktivÃ©r javascript og genindlÃ¦s siden.
+Cette page ne peut pas fonctionner sans javascript. Veuillez activer javascript et recharger la page.
+Denne siden kan ikke fungere uten javascript. Aktiver javascript og last siden pÃ¥ nytt.
+Ta strona nie moÅ¼e dziaÅaÄ bez javascript. WÅÄcz javascript i odÅwieÅ¼ stronÄ.
+Esta pÃ¡gina nÃ£o pode funcionar sem javascript. Favor habilitar o javascript e recarregar a pÃ¡gina.
+Den hÃ¤r sidan kan inte fungera utan javascript. Aktivera javascript och ladda om sidan igen.
+Deze pagina kan niet functioneren zonder javascript. Schakel javascript in en laad de pagina opnieuw.
+Ready to be invisible? Anonymous View lets anyone access and explore websites without leaving a trace.
+Startpage goes beyond private search with our proprietary private browsing feature, Anonymous View. This feature enables you to visit the websites from your search results anonymously, guaranteeing secure HTTPS connection, on both desktop and mobile devices. Anonymous View essentially acts like a VPN, but without an account or the fees.
+Learn more about how to be private online. Visit our privacy blog.
+Learn more about how to be private online. Visit our privacy blog.
+
+
+Source: https://www.startpage.com/privacy-please/startpage-articles/how-does-startpages-private-search-engine-work
+Title: How does Startpage’s Private Search Engine work?
+Author:
+                        
+                            Startpage
+An overview of Startpage’s data flow and how we deliver private search worldwide.
+Have you ever gotten a cold shiver down your spine all-of-a-sudden and that eerie feeling that someone is watching you? Yeah, us, too! But what if we told you that feeling is actually a real warning, especially if you’re on a computer? When you’re searching online, whether it’s for entertainment, shopping, educational information, trending news, or anything else, there’s a good chance that someone is watching (and using) everything you search, browse, and click on.
+But you might ask, what are they really getting? It’s not like you’re putting your credit card info and social security number online! However, the fact remains that you DO provide a ton of information when you’re online, including your location, device type, and interests, which can all be recorded and warehoused for later use. Electronic Frontier Foundation provides details on exactly what information is being collected and how in their Behind the One-Way Mirror report:
+“Trackers assemble data about our clicks, impressions, taps, and movement into sprawling behavioral profiles, which can reveal political affiliation, religious belief, sexual identity and activity, race and ethnicity, education level, income bracket, purchasing habits, and physical and mental health.” (https://www.eff.org/wp/behind-the-one-way-mirror)
+Before you freak out and put on a tinfoil hat before you surf the web again, it’s important to understand that protecting your online privacy is easier than you think and far from a lost cause. Sure, it’s concerning that your personal data is being collected and used, but you can take back control. And Startpage is where you should start!
+At Startpage, we help you control and protect your personal information. We believe you should be able to search the web without Big Data collecting your data or having ads follow you around.
+Each time you search with Startpage’s private search engine, we:
+You may have heard the Dutch enjoy a good, straight-forward conversation. You can always count on Startpage for that, too. Our goal is to help you clearly understand data privacy and how we are working to create a more private future. Here’s how Startpage private search works:
+You won’t have to worry that your search is being recorded with Startpage. Our encryption protocols prevent almost everyone, including your internet service provider, the NSA, or even a random hacker from taking a peek at your search. We use both Secure SocketLayer (SSL)/Transport Layer Security (TLS) and Perfect Forward Secrecy (PFS). SSL/TLS is an encryption protocol that establishes a secure connection between your browser and Startpage’s servers. PFS makes SSL/TLS encryption even more secure by ensuring that the SSL/TLS session keys used for each encrypted session are unique.
+Your search query is not only secure, but also anonymized. The search query runs through “premise servers” that are owned and managed by Startpage where: 1) servers are located in locked cabinets, 2) data personnel can’t log in and 3) only non-US Startpage administrators manage the servers to prevent any potential gag orders. It’s at this stage where we remove all identifying information from your search including your IP address. This means Google only ever sees Startpage, not the individual user.
+Consider Startpage your middleman. Any search query you make gets sent to a cloud server that doesn’t know you and communicates with Google. Search results are then returned to “premise servers” that are locked in cabinets, rather than going directly to your browser. This middle step better protects you by hiding you behind this privacy wall. We partner with Google because they have the industry’s best search technology compared to Yahoo or BING (which are widely used by other private search engines).
+The “premise servers” receive the results and send them back to you.
+Congratulations! Here is where you get truly private search results. Your experience as a user will have barely changed, but you get to keep your personal data to yourself.
+For an illustration of our privacy-guarding data flow diagram, check out: https://support.startpage.com/index.php?/Knowledgebase/Article/View/1276/0/what-is-the-startpage-privacy-guarding-data-flow.
+We love that there are choices when it comes to protecting your personal information! It means that society is moving towards a future where users control what personal data they share and what they choose to keep private. Like any movement, the more people who come on board, the greater the chance that we all win.
+At Startpage, we’ve understood the importance of protecting personal data from the, well, start. This means we’ve essentially been the leader in the privacy game from the get-go and nowadays are known as the “the world’s most private search engine.”
+Here are a couple key differentiators that set us apart from other search engines:
+We all have friends that like scary movies. They love the feeling of terror, at least in part, because they’re in control of when they feel it. At Startpage, we want that “I’m being watched” feeling to be totally in your control too. So when it comes to your personal data, the choice is entirely up to you. You get to decide what you want to share and what you want to remain private. Choose wisely!
+Privacy Pro Tip: Always read privacy policies. Following the California Consumer Privacy Act, many websites have updated their privacy policies. You can start with ours: https://www.startpage.com/en/search/privacy-policy.html
+If you find information unclear or have any questions, our support team is at your service (https://support.startpage.com/index.php?/Tickets/Submit/RenderForm).
+How we’re protecting your private search, and what it means for you If you’ve recently…
+The short answer Yes. Startpage is free thanks to ads. Our ads are non-personalized and…
+Learn more about how to be private online. Visit our privacy blog.
+
+
