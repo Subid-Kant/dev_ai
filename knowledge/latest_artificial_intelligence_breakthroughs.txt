@@ -5379,3 +5379,63 @@ Windows is introducing new process container controls that provide Component Obj
 Windows is introducing new process container controls that provide COM and IPC governance, granular network policies and identity‑proofing protections, giving organizations clearer boundaries around how agents operate and how their activity is isolated, observed and governed. The process-container controls will give each running agent or app a protected workspace with clear limits on what it can talk to. A new learning and permissive mode will allow teams to observe how an agent normally communicates with system services before fully enforcing restrictions.
 
 
+Source: https://research.microsoft.com/en-us/news/headlines/watts-090413.aspx
+Title: Microsoft Research – Emerging Technology, Computer, & Softwa…
+Microsoft Research conducts fundamental science and technology research across a spectrum of research areas. With labs around the globe we pursue breakthroughs across the computing and AI stack to accelerate discovery across sciences and advance the frontiers of computing and AI to create new foundations for others to build upon.
+Artificial intelligence | Search & information retrieval | Human language technologies | Human-computer interaction | Computer vision | Graphics & multimedia | Audio & acoustics
+Medical, health & genomics | Economics | Social sciences | Technology for emerging markets | Ecology & environment
+Security, privacy & cryptography | Systems & networking | Data platforms and analytics | Programming languages & software engineering | Hardware & devices | Quantum computing | Algorithms | Mathematics
+November 17, 2026
+		 | Doug Burger, Ava Amini, Eric Horvitz, Dr. Eric Topol
+For nearly 35 years, Microsoft Research has shaped the technology people use every day. We have accomplished this through a commitment to hiring the world’s top minds and giving them the autonomy, resources, and support to conduct research in the areas they believe are most important to society and the planet.
+We work collectively to make Microsoft Research a welcoming and productive space for all researchers. Join us and help change millions of lives for the better.
+
+
+Source: https://research.microsoft.com/en-us/news/headlines/heilderbergforum-061812.aspx
+Title: research.microsoft.com
+Microsoft Research conducts fundamental science and technology research across a spectrum of research areas. With labs around the globe we pursue breakthroughs across the computing and AI stack to accelerate discovery across sciences and advance the frontiers of computing and AI to create new foundations for others to build upon.
+Artificial intelligence | Search & information retrieval | Human language technologies | Human-computer interaction | Computer vision | Graphics & multimedia | Audio & acoustics
+Medical, health & genomics | Economics | Social sciences | Technology for emerging markets | Ecology & environment
+Security, privacy & cryptography | Systems & networking | Data platforms and analytics | Programming languages & software engineering | Hardware & devices | Quantum computing | Algorithms | Mathematics
+November 17, 2026
+		 | Doug Burger, Ava Amini, Eric Horvitz, Dr. Eric Topol
+For nearly 35 years, Microsoft Research has shaped the technology people use every day. We have accomplished this through a commitment to hiring the world’s top minds and giving them the autonomy, resources, and support to conduct research in the areas they believe are most important to society and the planet.
+We work collectively to make Microsoft Research a welcoming and productive space for all researchers. Join us and help change millions of lives for the better.
+
+
+Source: https://research.microsoft.com/en-us/news/headlines/gemmellbell-091609.aspx
+Title: research.microsoft.com
+Microsoft Research conducts fundamental science and technology research across a spectrum of research areas. With labs around the globe we pursue breakthroughs across the computing and AI stack to accelerate discovery across sciences and advance the frontiers of computing and AI to create new foundations for others to build upon.
+Artificial intelligence | Search & information retrieval | Human language technologies | Human-computer interaction | Computer vision | Graphics & multimedia | Audio & acoustics
+Medical, health & genomics | Economics | Social sciences | Technology for emerging markets | Ecology & environment
+Security, privacy & cryptography | Systems & networking | Data platforms and analytics | Programming languages & software engineering | Hardware & devices | Quantum computing | Algorithms | Mathematics
+November 17, 2026
+		 | Doug Burger, Ava Amini, Eric Horvitz, Dr. Eric Topol
+For nearly 35 years, Microsoft Research has shaped the technology people use every day. We have accomplished this through a commitment to hiring the world’s top minds and giving them the autonomy, resources, and support to conduct research in the areas they believe are most important to society and the planet.
+We work collectively to make Microsoft Research a welcoming and productive space for all researchers. Join us and help change millions of lives for the better.
+
+
+Source: https://research.microsoft.com/en-us/news/headlines/wikibhashapr-101810.aspx
+Title: research.microsoft.com
+Microsoft Research conducts fundamental science and technology research across a spectrum of research areas. With labs around the globe we pursue breakthroughs across the computing and AI stack to accelerate discovery across sciences and advance the frontiers of computing and AI to create new foundations for others to build upon.
+Artificial intelligence | Search & information retrieval | Human language technologies | Human-computer interaction | Computer vision | Graphics & multimedia | Audio & acoustics
+Medical, health & genomics | Economics | Social sciences | Technology for emerging markets | Ecology & environment
+Security, privacy & cryptography | Systems & networking | Data platforms and analytics | Programming languages & software engineering | Hardware & devices | Quantum computing | Algorithms | Mathematics
+November 17, 2026
+		 | Doug Burger, Ava Amini, Eric Horvitz, Dr. Eric Topol
+For nearly 35 years, Microsoft Research has shaped the technology people use every day. We have accomplished this through a commitment to hiring the world’s top minds and giving them the autonomy, resources, and support to conduct research in the areas they believe are most important to society and the planet.
+We work collectively to make Microsoft Research a welcoming and productive space for all researchers. Join us and help change millions of lives for the better.
+
+
+Source: https://research.microsoft.com/en-us/news/headlines/lanier-042910.aspx
+Title: research.microsoft.com
+Microsoft Research conducts fundamental science and technology research across a spectrum of research areas. With labs around the globe we pursue breakthroughs across the computing and AI stack to accelerate discovery across sciences and advance the frontiers of computing and AI to create new foundations for others to build upon.
+Artificial intelligence | Search & information retrieval | Human language technologies | Human-computer interaction | Computer vision | Graphics & multimedia | Audio & acoustics
+Medical, health & genomics | Economics | Social sciences | Technology for emerging markets | Ecology & environment
+Security, privacy & cryptography | Systems & networking | Data platforms and analytics | Programming languages & software engineering | Hardware & devices | Quantum computing | Algorithms | Mathematics
+November 17, 2026
+		 | Doug Burger, Ava Amini, Eric Horvitz, Dr. Eric Topol
+For nearly 35 years, Microsoft Research has shaped the technology people use every day. We have accomplished this through a commitment to hiring the world’s top minds and giving them the autonomy, resources, and support to conduct research in the areas they believe are most important to society and the planet.
+We work collectively to make Microsoft Research a welcoming and productive space for all researchers. Join us and help change millions of lives for the better.
+
+
