@@ -5595,3 +5595,47 @@ This material may not be published, broadcast, rewritten, or redistributed.
         provided by LSEG.
 
 
+Source: https://attack.mitre.org/resources/updates/
+Title: Updates | MITRE ATT&CK®
+Note: This page covers the ATT&CK v20.2 release. For the original ATT&CK v20 release notes, see Updates - October 2026.
+This Agile release adds the ARTEX agentic framework, the China-nexus group VAPOR PANDA, an intrusion into Hugging Face by rogue AI agents, and a cross-domain campaign against French refrigeration systems.
+
+
+Source: https://attack.mitre.org/resources/updates/updates-october-2024/
+Title: Updates - October 2024 - MITRE ATT&CK®
+The October 2024 (v16) ATT&CK release updates Techniques, Groups, Campaigns and Software for Enterprise.
+The biggest changes in ATT&CK v16 are a refactoring of Cloud platforms to better reflect real-world adversary activity along with improvements to platform descriptions, a dramatic expansion in the number of techniques with detection notes and analytics, and continued improvements to coverage of criminal threat actors. As a result of Cloud platform refactoring, the Azure AD, Office 365, and Google Workspace platforms have been removed from Enterprise ATT&CK and the Identity Provider and Office Suite platforms have been added in their place. An accompanying blog post describes these changes as well as additional improvements across Enterprise ATT&CK's various platforms.
+This release also includes a human-readable detailed changelog showing more specifically what changed in updated ATT&CK objects, and a machine-readable JSON changelog, whose format is described in ATT&CK's Github.
+This version of ATT&CK contains 844 Pieces of Software, 186 Groups, and 42 Campaigns
+Broken out by domain:
+
+
+Source: https://attack.mitre.org/resources/updates/updates-october-2026/
+Title: Updates - October 2026 - MITRE ATT&CK®
+Note: For the subsequent ATT&CK v20.2 release notes, see Updates - December 2026.
+The October 2026 (v20) ATT&CK release updates Techniques, Groups, Campaigns and Software for Enterprise, Mobile, and ICS.
+The biggest change in ATT&CK v20 is expanded coverage of recent adversary activity and tradecraft, including new Campaigns covering attacks on U.S. water utilities and an AI-assisted breach of Mexican government infrastructure, along with AI-focused and AI-enabled Techniques in Enterprise and execution and command and control Techniques in ICS.
+It also un-deprecates the Mobile Technique Deliver Malicious Application via Other Means, last seen in ATT&CK v11. ICS Detection Strategies now include platform and Asset context, and Mobile Detection Strategies account for the visibility limits of Android and iOS.
+An accompanying blog post describes these changes as well as additional improvements across ATT&CK's various domains and platforms.
+This release also includes a human-readable detailed changelog showing more specifically what changed in updated ATT&CK objects, and a machine-readable JSON changelog, whose format is described in ATT&CK's GitHub.
+This version of ATT&CK contains 971 Software, 182 Groups, and 61 Campaigns.
+
+
+Source: https://attack.mitre.org/resources/updates/updates-april-2026/
+Title: Updates - April 2026 - MITRE ATT&CK®
+Note: For the subsequent ATT&CK v19.2 release notes, see Updates - August 2026.
+The April 2026 (v19) ATT&CK release updates Techniques, Groups, Campaigns and Software for Enterprise, Mobile, and ICS.
+The biggest changes in ATT&CK v19 are the split of the Defense Evasion Tactic in Enterprise ATT&CK into the Stealth and Defense Impairment Tactics, the addition of Sub-Techniques to ICS ATT&CK, and the beginnings of Detection Strategies in Mobile ATT&CK. A post describing the rationale behind the Defense Evasion split was published to ATT&CK's Blog in March, and an accompanying blog post describes final details of the split, contains guidance for transitioning to the new Tactics, and details changes across the entire ATT&CK release.
+This release also includes a human-readable detailed changelog showing more specifically what changed in updated ATT&CK objects, and a machine-readable JSON changelog, whose format is described in ATT&CK's Github.
+This version of ATT&CK contains 949 Pieces of Software, 178 Groups, and 59 Campaigns.
+
+
+Source: https://attack.mitre.org/resources/updates/updates-october-2025/
+Title: Updates - October 2025 - MITRE ATT&CK®
+The October 2025 (v18) ATT&CK release updates Techniques, Groups, Campaigns and Software for Enterprise, Mobile, and ICS.
+The biggest changes in ATT&CK are related to the defensive portion of the framework. Detections in techniques have been replaced with Detection Strategies resulting in the addition of Detection Strategies and Analytics, major updates to Data Components, as well as the deprecation of Data Sources. ATT&CK's STIX representation, including these new objects, is described in detail in ATT&CK Data Model. A post describing the defensive changes to the ATT&CK website and the rationalle behind them was published to ATT&CK's Blog in July 2025, and an accompanying blog post describes changes across the release.
+In this release the Mobile Technique Abuse Accessibility Features has been un-deprecated (last seen in ATT&CK v6).
+This release also includes a human-readable detailed changelog showing more specifically what changed in updated ATT&CK objects, and a machine-readable JSON changelog, whose format is described in ATT&CK's Github.
+This version of ATT&CK contains 910 Pieces of Software, 176 Groups, and 55 Campaigns.
+
+
