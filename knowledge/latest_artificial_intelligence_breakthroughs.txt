@@ -5639,3 +5639,8 @@ This release also includes a human-readable detailed changelog showing more spec
 This version of ATT&CK contains 910 Pieces of Software, 176 Groups, and 55 Campaigns.
 
 
+Source: https://apnews.com/article/ai-2026-openai-anthropic-nvidia-china-9e7280d9b3469d7b750004b305ece7e8
+Title: AI in 2026: Rogue agents, a intensifying US-China race and N…
+Artificial intelligence made giant leaps in capability in 2026, with leading labs releasing ever more powerful models and …
+
+
