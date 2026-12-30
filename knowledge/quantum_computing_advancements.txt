@@ -9360,3 +9360,38 @@ You're in control with on-demand account management from Quantum Fiber through o
 Â© 2026 AT&T Intellectual Property. AT&T and globe logo are registered trademarks of AT&T Intellectual Property. All other marks are the property of their respective owners.
 
 
+Source: https://www6.slac.stanford.edu/research/slac-science-explained/quantum
+Title: Quantum explained: The fascinating world unlocking new scientific ...
+Learn about our science, people, facilities and partners. Discover our history and vision for the future.
+Cut through the jargon while exploring our research.
+Get an overview of research at SLAC:  X-ray and ultrafast science, particle and astrophysics, cosmology, particle accelerators, biology, energy and technology.
+Revealing nature’s fastest processes with X-rays, lasers and electrons
+Studying the particles and forces that knit the cosmos together
+Building smaller, faster, more powerful accelerators for all
+Understanding the machinery of life at its most basic level
+Breaking new ground in securing abundant, affordable and reliable energy.
+Learn about SLAC’s role in this national intiative led by the Department of Energy.
+Learn more about the places where science happens at SLAC: our major facilities, institutes and centers.
+Facility for Advanced Accelerator Experimental Tests
+Kavli Institute for Particle Astrophysics & Cosmology
+SLAC & Stanford build the world’s largest digital camera for the Legacy Survey of Space and Time (LSST).
+Find a career, partner with us or apply to use our tools and facilities.
+Apply to become a user of our scientific research facilities and instruments.
+Get the latest news about the lab, our science and discoveries. Explore SLAC events and learn how to participate.
+This joint publication of SLAC and Fermilab is your view into the world of particle physics.
+Check out our quantum explainers to learn more about the intriguing quantum realm and how researchers at the Department of Energy’s SLAC National Accelerator Laboratory are advancing this field.
+Quantum mechanics explains how the world works at the smallest scales, down to its subatomic building blocks. Often, objects at these scales behave in counterintuitive ways. Particles can be in superposition, a state that holds multiple possible outcomes, or can become so deeply connected through quantum entanglement that measuring one instantly reveals the other’s state, no matter how far apart they are. These unique behaviors are at the core of technologies like quantum computing, sensing and networking.
+If you flip a coin in our everyday world, it will land on heads or tails. An electron’s spin also has two possible outcomes, spin up or spin down. But here's the quantum twist: While the coin will always be either heads or tails, the electron’s state is a superposition of both spin states until the spin is measured, at which point the superposition collapses into one definite outcome.
+Quantum mechanics allows us to harness these intriguing properties to unlock new possibilities in science and technology. Quantum computers use these rules to solve complex problems faster, while quantum sensors detect tiny changes with incredible precision.
+Everything is quantum. The world we live in is driven by quantum mechanics, and we can take advantage of these principles for remarkable advancements
+“Everything is quantum,” says SLAC scientist Paul Welander, head of the Quantum Devices Department in the Technology Innovation Directorate. “The world we live in is driven by quantum mechanics, and we can take advantage of these principles for remarkable advancements. What stands out to me about SLAC is our ability to manipulate and understand matter at its fundamental levels, which is critical for developing devices and technologies that exploit the quantum mechanical behavior of materials and circuits. We are world experts in detecting ultra-small quantities of energy and matter, equipped with the engineering capabilities to build groundbreaking instruments that push quantum technologies forward.”
+Superconducting quantum bits, or qubits, are at the heart of many quantum computers, acting like supercharged versions of the traditional bits found in classical...
+Quantum sensing uses quantum phenomena to detect extremely subtle signals or changes that are beyond the reach of many traditional sensors.
+Quantum materials behave in unexpected ways compared to the classical materials we are used to.
+Quantum networking is the framework that uses the strange properties of quantum mechanics to transmit quantum information, encoded in qubits, from one quantum device...
+SLAC National Accelerator Laboratory 2575 Sand Hill Road  Menlo Park, CA 94025-7015  650.926.3300
+Receive breaking news and a monthly roundup of cutting-edge science, SLAC milestones and events.
+We explore how the universe works at the biggest, smallest and fastest scales and invent powerful tools used by scientists around the globe.
+© 2026 SLAC National Accelerator Laboratory is operated by Stanford University for the U.S. Department of Energy Office of Science.
+
+
