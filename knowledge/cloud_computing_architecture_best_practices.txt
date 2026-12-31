@@ -2464,3 +2464,21 @@ Title: Microsoft OneDrive: AI Online Free Cloud Storage & File Sharing
 Store, share, and back up files and photos with Microsoft OneDrive. Get free, secure online cloud storage, file sharing, and AI-powered …
 
 
+Source: https://www.gartner.com/en/infrastructure-and-it-operations-leaders/topics/cloud-strategy
+Title: Transform IT Value with a Cloud Strategy Roadmap | Gartner
+Dec 10, 2026 · Empower your enterprise with a cloud strategy that maximizes IT value. Access this Gartner roadmap to align …
+
+
+Source: https://www.ibm.com/think/architectures
+Title: IBM Architecture Collection: Patterns, Solutions & Hybrid Cloud …
+Simplify and streamline how you design, develop and implement your cloud, hybrid and on-premises workload infrastructures.
+Collections of tried, tested, and reviewed architecture patterns and solutions that enable use of leading-edge hybrid cloud and AI technologies to help you better meet your changing business and technical objectives.
+Proven architecture patterns that accelerate the creation of technology solutions to meet your business challenges.
+Deployable architectures on IBM Cloud that help you accelerate innovation, enhance efficiency, and maintain security and compliance while optimizing costs.
+Papers, guides, and other publications to help you create and implement solutions for your business and your clients.
+The IBM Well-Architected Framework provides recommendations and best practices to help hybrid cloud architects design secure, performant solutions.
+IBM IT Architect Assistant is a collaborative tool for creating and documenting IT solution architectures. Build diagrams just like the reference architectures in the IBM Hybrid Cloud Architecture Center and then customize them for specific projects or initiatives. You can also create documentation for reviews and other communications.
+Architecture diagram templates allow you to easily create your own architectures using simple icons to represent architecture components. Start with an existing pattern and customize it to your environment, or build your own pattern from scratch using any combination of components.
+If you need help or have questions anywhere along your architecture journey, we can help. Book a meeting with one of our experts, where we work collaboratively with you to find the right answer for your business needs.
+
+
