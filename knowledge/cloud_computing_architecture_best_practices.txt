@@ -2482,3 +2482,8 @@ Architecture diagram templates allow you to easily create your own architectures
 If you need help or have questions anywhere along your architecture journey, we can help. Book a meeting with one of our experts, where we work collaboratively with you to find the right answer for your business needs.
 
 
+Source: https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage?msockid=3e155e09cd1f63542e824648ccd6627c
+Title: Microsoft OneDrive: AI Online Free Cloud Storage & File Sharing
+Store, share, and back up files and photos with Microsoft OneDrive. Get free, secure online cloud storage, file sharing, and AI-powered …
+
+
