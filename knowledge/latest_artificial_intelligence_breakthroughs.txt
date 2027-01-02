@@ -5804,3 +5804,337 @@ This material may not be published, broadcast, rewritten, or redistributed.
         provided by LSEG.
 
 
+Source: https://aws.amazon.com/security/security-bulletins/rss/
+Title: Latest Bulletins - Amazon Web Services (AWS)
+AWS is the world's most comprehensive cloud, enabling organizations to accelerate innovation, reduce costs, and scale more efficiently
+Migrate to modernize → Modernize to unlock data → unlock data to run AI
+Clear technical debt, modernize infrastructure, and move to the cloud
+Get production-ready AI that automates, builds, creates, decides, and engages at scale
+Get started with one of these featured services or browse all
+Eliminate tech debt with agentic AI to modernize legacy systems and code
+Serverless relational database service for PostgreSQL, MySQL, and DSQL
+The trusted platform to run inference and build agents at scale
+A fast, cost-effective frontier open weight model for software engineering and agentic workflows
+Secure and resizable compute capacity for virtually any workload
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Optimize performance and scale for analytics and AI workloads
+Search and analytics engine for log, text, and trace data
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Integrate distributed systems and serverless applications with less code
+Fully managed service to secure and scale RESTful APIs
+Connects applications to events, data, and AI models with GraphQL
+Builds event-driven apps at scale across AWS, SaaS or existing systems
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Build and scale the next wave of AI innovation on AWS
+The trusted platform to run inference and build agents at scale
+The platform to build, connect, and optimize production agents, with any frameworks and models
+A fast, cost-effective frontier open weight model for software engineering and agentic workflows
+Build, customize, and deploy AI models at any scale with governance and control at every step
+An automated reasoning service that keeps agents within bounds and on task
+AI chip designed to deliver high performance at lower cost for modern deep learning AI workloads
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Solutions to make your team and organization more productive
+Leverage a suite of AI teammates for customer service, supply chain, healthcare, and hiring
+Turn every customer interaction into a moment worth remembering
+Move your supply chain teams from firefighting to strategic management
+Streamline patient scheduling, clinical documentation, and medical coding for care teams
+Accelerate quality scaled hiring from weeks to hours
+Give your team cloud desktops the business won't outgrow
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Run instances, containers, and serverless computing
+Virtual servers with full control over compute resources
+Easily migrates, deploys, and scales full-stack applications on AWS
+Fully managed AWS native container orchestration service
+Managed Kubernetes service for running containerized applications
+Service for running code without thinking about servers or clusters
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Transform customer experiences without compromising on cost
+AI-native solution for delivering exceptional experiences across customer interactions
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Serverless relational database service for PostgreSQL, MySQL, and DSQL
+Serverless MongoDB-API compatible document database service
+Serverless distributed NoSQL database for workloads at any scale
+Serverless cache with Valkey-, Memcached-, and Redis OSS-compatibility
+Fully managed, in-memory database with Valkey- and Redis OSS-compatibility
+Serverless graph database and fully managed graph analytics
+Oracle Databases, RAC, and applications deployed in AWS datacenters
+Fully managed database service for popular relational database engines
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+The most capable generative AI-powered assistant for software development
+Everything you need to easily start, build, and scale web apps
+Infrastructure-as-code framework to model cloud resources
+Client libraries to build AWS-integrated applications
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Run cloud-native virtual desktops, secure web browsers, and streaming apps
+Secure cloud desktops that scale instantly across any device
+Transform desktop apps into cloud services delivered to any browser
+Remote enterprise browser for protected access to web resources
+Run your preferred VDI platform on AWS-managed infrastructure
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Game server hosting purpose-built to power the world's most demanding games
+Managed service for low-latency, high frame rate game streaming at global scale
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Comprehensive suite of tools to manage, analyze, and optimize AWS cloud spending
+Audit trail for governance, compliance, and security monitoring across AWS accounts
+Recommendation engine that analyzes usage to optimize cost and performance
+Configuration tracking and compliance auditing for AWS resources
+Built-in search tool to surface and explore resources across AWS
+Centralized governance and controls for multi-account AWS environments
+Operations hub to manage and automate AWS resources at scale
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Create digital content, and build live and on-demand video workflows
+AI-powered vertical video in real time—fully managed and at scale
+Linear channel assembly and personalized ad-insertion
+Sets up, deploys, and scales a cloud render farm in minutes
+Builds engaging live stream and interactive video experiences
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Eliminate tech debt with agentic AI to modernize legacy systems and code
+Securely migrates databases with minimal downtime and zero data loss
+Managed service to run and modernize VMware-based workloads on AWS
+Outcome-driven methodology to accelerate migration and modernization planning
+Integrated platform to modernize, migrate, test, and run mainframe applications
+Best practices and funding support to guide large-scale migrations
+Analyze and reduce computing and licensing costs pre- and post- migration
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Support operations across AWS, other clouds, and on-premises environments
+Federated query engine to analyze data across AWS, on-premises, and multicloud environments
+Observability tool to collect metrics, logs, and events across AWS, multicloud, and hybrid environments
+Managed Kubernetes to run containerized applications in the cloud or on-prem
+Edge-to-cloud IoT services and solutions for intelligent outcomes
+Infrastructure to deploy latency-sensitive workloads near end users
+Federated vector database, search, and log analytics solution across AWS, multicloud, and hybrid environments
+Fully managed solutions for on-premises and edge workloads
+Unified operations hub to manage and automate AWS and hybrid environments
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Run every workload on a secure and reliable global network
+Global content delivery network to accelerate web and API performance
+Traffic distribution service for high availability and fault tolerance
+Global domain name system (DNS) to route user traffic with low latency
+Central hub to connect VPCs and on-premises networks
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Catch issues before deployment, respond to incidents, and improve application reliability
+Audit and visibility tool to track user activity and API usage
+Observability service for monitoring metrics, logs, and alarms at scale
+Configuration auditing and compliance tracking for AWS resources anywhere
+Multi-account governance for secure, scalable setup
+Search, visualization, and analytics for petabyte-scale log and observability data
+Prepare and protect your applications from disruptions
+Operations hub to automate tasks and manage resources at scale
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Secure your workloads and applications in the cloud
+Discover, prioritize, validate, and remediate security risks at machine speed
+Offers secure, scalable, and customized sign-up and sign-in in minutes
+Intelligent threat detection for accounts, workloads, and data
+Management of identities and access to AWS services and resources
+Managed creation and control of keys to encrypt or digitally sign data
+Network-level protection for VPCs with customizable rules
+Unified dashboard for security posture, management, and compliance
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Centrally manages and automates data protection across AWS services
+Fully managed, elastic, high-performance file storage for AI and HPC
+Fully managed NetApp ONTAP file systems with enterprise features
+Fully managed, elastic, scale-out file systems for NAS workloads
+Fully managed Windows shared file systems with full SMB support
+Object storage with virtually unlimited scale for AI, analytics, and archives
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Agentic application to forecast demand, generate supply plans, and actively monitor execution
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+From startups to enterprises, find AWS solutions scaled to your needs. Access tailored resources, pricing models, and support levels.
+Discover curated Solutions that address varied analytics use cases
+Discover curated Solutions that address varied artificial intelligence use cases
+Discover curated Solutions that address varied migration and modernization use cases
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Transform your industry with AWS cloud solutions. Access proven architectures, compliance guides, and success stories of customers using AWS products tailored to your sector. Explore AWS solutions for your industry.
+Cloud solutions to help customers build satellites, conduct space and launch operations, and reimagine space exploration
+Build smarter vehicles and transform mobility with cloud solutions
+Solutions to help facilitate teaching, learning, student engagement, better learning outcomes and modernize IT operations
+Revamp legacy operations and accelerate the development of innovative renewable energy business models
+Develop innovative and secure solutions across banking, capital markets, insurance, and payments
+Enable game development for every genre and platform, from AAA titles to indie studios
+Solutions designed to help government agencies modernize, meet mandates, reduce costs, and deliver mission outcomes
+Accelerate innovation and improve patient care with healthcare data management and security
+Transform media & entertainment with the most purpose-built capabilities and partner solutions of any cloud
+Cloud solutions to help nonprofits and NGOs maximize their mission impact and donor relationships
+Empower brands to drive market differentiation and growth with cloud solutions
+Design and deliver next-generation chip solutions with cloud technology
+Fuel innovative fan, broadcast, and athlete experiences
+Tools and resources to help organizations achieve their sustainability goals with AWS
+Accelerate innovation, scale with confidence, and add agility with cloud-based telecom solutions
+Elevate travel and hospitality with solutions that boost customer experiences and operational efficiency
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+From startups to enterprises, find AWS solutions scaled to your needs. Access tailored resources, pricing models, and support levels.
+Tailored services for enterprise-level security, compliance, privacy, and governance needs
+Foster innovation and support impactful projects in government, education, and nonprofit sectors
+Smart businesses need IT that scales. Discover the benefits of migrating to the cloud, enhancing security, and more
+From the spark of an idea, to your first customer, to IPO and beyond, let AWS help you build and grow your startup
+Evolve with your customers. AWS helps you migrate, scale, and innovate your applications without IT constraints
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Find vetted solutions and guidance for business and technical use cases.
+Find all solutions across Technology, Industry and Cross-Industry
+Explore new capabilities and the latest technologies
+Learn how customers around the world accelerate their cloud
+Get free, hands-on experience with AWS products and services
+Explore different offer programs to gain hands-on experience
+Get detailed technical guides and references for all AWS services and tools
+Build and validate your AWS cloud skills and technical expertise
+Expand your knowledge of the cloud with expert guides and diagrams
+Learn, build, and connect with builders in the AWS community
+Connect, collaborate, and learn from AWS experts in the cloud computing community
+Collaborate with AWS partners to grow your business
+Access proactive guidance, issue resolution, and helpful tools
+Accelerate business transformation with expert guidance and packaged solutions
+
+
+Source: https://aws.amazon.com/security/security-bulletins/2026-160-aws/
+Title: CVE-2026-98432 - Linux kernel IPv4 TCP use-after-free Issue
+AWS is the world's most comprehensive cloud, enabling organizations to accelerate innovation, reduce costs, and scale more efficiently
+Migrate to modernize → Modernize to unlock data → unlock data to run AI
+Get started with one of these featured services or browse all
+From startups to enterprises, find AWS solutions scaled to your needs. Access tailored resources, pricing models, and support levels.
+Bulletin ID: 2026-160-AWSScope: AWSContent Type: Important (requires attention)Publication Date: 10/30/2026 22:15 PM PDTLast Updated Date: 12/14/2026 13:30 PM PST
+AWS is aware of CVE-2026-98432, a memory issue in the Linux kernel IPv4 TCP handshake path affecting kernel versions 4.4 and later. Under specific conditions, a remote, unauthenticated third-party can send crafted IPv4 TCP packets that carry IP options to an affected listener. This results in a kernel crash, disclosure of kernel memory, or memory corruption. Researchers have demonstrated unauthenticated remote code execution against hosts with a Multipath TCP (MPTCP) listener. We have no evidence that this issue has been leveraged at this time. We will update this bulletin as more information becomes available.
+Amazon Linux 2 and Amazon Linux 2023 kernel packages for the resolution of CVE-2026-98432 are available. Customers should update their kernel packages and reboot. Kernel versions kernel-4.14, kernel-5.4, kernel-5.10, kernel-5.15, kernel-6.1, kernel-6.12, & kernel-6.18: Available now.
+Advisories: ALAS2-2026-4065, ALAS2KERNEL-5.4-2026-135, ALAS2KERNEL-5.10-2026-137, ALAS2KERNEL-5.15-2026-120, ALAS2023-2026-3365, ALAS2023-2026-3335, ALAS2023-2026-3251.
+# Amazon Linux 2
+                       sudo yum update kernel && sudo reboot
+# Amazon Linux 2023 Kernel 6.1
+                       sudo dnf update kernel --releasever=latest && sudo reboot
+# Amazon Linux 2023 Kernel 6.12
+                       sudo dnf update kernel6.12 --releasever=latest && sudo reboot
+# Amazon Linux 2023 Kernel 6.18
+                       sudo dnf update kernel6.18 --releasever=latest && sudo reboot
+Amazon Linux 2023 instances that are locked to a release version must use release 2023.12.20261102 or later to receive the updated kernel.
+Customers running self-managed Linux instances on Amazon EC2 are responsible for updating the kernel on those instances. If you run Amazon Linux, update the kernel package as described above. If you run another Linux distribution, follow your distribution's guidance for applying the fix when it becomes available.
+After updating the kernel, a reboot is required for the fix to take effect. A kernel update and reboot is the only complete remediation for this issue.
+AWS Web Application Firewall, Application Load Balancer, Classic Load Balancer, TLS Listeners on Network Load Balancer, Amazon CloudFront, Amazon API Gateway
+Customers using the above services do not receive TCP connections from untrusted sources directly when following best practices. AWS is applying updates to the underlying infrastructure of these services and no immediate customer action is required if you are using these services. We still recommend customers update their self-managed instances behind these services within the next 30 days.
+Global Accelerator does not support IP options on IPv4 TCP packets. All incoming packets containing IP options are dropped by Global Accelerator's data plane before any connection is processed. As such, Global Accelerator's data plane itself and all endpoints behind Global Accelerator are not affected by this issue.
+The Amazon EKS-managed Kubernetes control plane has been updated to address this issue. No customer action is required for the EKS control plane.
+Amazon EKS has released updated EKS-optimized Amazon Linux 2023 AMIs (release v20261031) that address this issue. Customers using managed node groups, self-managed nodes, or Karpenter with these AMIs should update their nodes to v20261031 or later.
+Amazon EKS released updated EKS Auto Mode AMIs on October 31, 2026. EKS Auto Mode automatically replaces existing nodes with nodes running the updated AMI, subject to your NodePool disruption budgets. No customer action is required for EKS Auto Mode. EKS Auto Mode AMIs are named in the form "Bottlerocket (EKS Auto, Standard) 2026.10.31". To check which AMI your nodes are running, run the command `kubectl get node -o wide` and compare the OS-IMAGE column.
+Amazon EKS Fargate Pods launched after November 1, 2026, 9:00 AM PST (November 1, 2026, 5:00 PM UTC) run on the patched platform. Amazon EKS replaces pods that were already running within 14 days as part of our routine patching cycle.
+We have deployed mitigations worldwide to prevent exploitation on your caches. The long-term remediation will be for you to apply a self-service update to your ElastiCache clusters named either elasticache-20261106-arm or elasticache-20261106-intel, which is now available.
+We are deploying mitigations worldwide to prevent exploitation on your databases. The long-term remediation will be for you to apply a self-service update to your MemoryDB clusters named memorydb-20261106-arm, which is now available.
+RTB Fabric gateways terminate inbound TCP connections and open separate connections to customer endpoints, so IPv4 packets carrying IP options are not passed through to the endpoints that receive traffic from RTB Fabric. AWS has completed updates to the underlying infrastructure of RTB Fabric, and no customer action is required for RTB Fabric. Customers running self-managed Linux instances, including endpoints that send or receive traffic through RTB Fabric, are responsible for updating the kernel on those instances as described for Amazon EC2 above.
+Elastic Beanstalk platforms based on Amazon Linux 2023 use affected kernel versions. Elastic Beanstalk Windows Server platforms are not affected.
+Elastic Beanstalk has released Amazon Linux 2023 platform versions that include the patched kernel. These platform versions were released on November 4, 2026, and use AMI version 2023.12.20261102. For details, see the Elastic Beanstalk release notes. Environments with managed platform updates enabled update to the patched version during their next maintenance window. For other environments, update the platform version.
+If you can't update your platform version right away, update the kernel on your environment's instances and reboot, as described in the Amazon Linux section above. Instances that Elastic Beanstalk launches later, for example when scaling out or replacing an instance, start from the platform AMI. They need the same update until your environment runs the patched platform version.
+Customers running ECS on EC2 should update the kernel on their container instances and reboot, or replace them with instances launched from the latest ECS-optimized AMI (release 20261031).
+Fargate: AWS has released a patched platform version. All new tasks launched after November 1, 2026, 9:00 AM PST (November 1, 2026, 5:00 PM UTC) use the patched platform version. Existing tasks are retired per your task retirement settings, or you can replace them sooner as described in Task retirement and maintenance for AWS Fargate.
+ECS Managed Instances: AWS has released an updated AMI, and new instances launched after the same time use the patched AMI. Existing instances are drained 14 days after launch, or earlier to align with your event windows (Patching in Amazon ECS Managed Instances). To update immediately, drain them manually.
+The patched Bottlerocket kernel has been released. Updated Bottlerocket AMIs bottlerocket v1.68.1 with the patched kernel were released on 10/31.
+Lambda workloads are not affected by this issue. CVE-2026-98432 requires an actor to send a specially crafted network packet to a publicly reachable IPv4 TCP port on an affected host. Lambda functions do not have public IPv4 TCP ports, so there is no path for an external party to reach your function's execution environment with the type of traffic needed to trigger this issue. No action is required on your part.
+As a defense-in-depth measure, we are proactively applying the kernel patch to the Lambda service infrastructure.
+Customers running self-managed Linux instances on Amazon Lightsail are responsible for updating the kernel on those instances. If you run Amazon Linux, update the kernel package as described above. If you run another Linux distribution, follow your distribution's guidance for applying the fix when it becomes available.
+After updating the kernel, a reboot is required for the fix to take effect. A kernel update and reboot is the only complete remediation for this issue.
+Customers running Linux targets behind AWS PrivateLink endpoint services should update the kernel on those targets and reboot, or apply the interim steps below until they can.
+Customers running Layer 4 (TCP) targets on Linux behind VPC Lattice should update the kernel on those targets and reboot, or apply the interim steps provided below until they can.
+RDS/Aurora customers should verify that their database ports are not accessible from the internet. Additionally, we have fully deployed a worldwide mitigation to address this issue on your database hosts. Long term remediation will be for you to patch your database OS. This patch is now available for you to apply.
+Neptune customers should verify that their database ports are not accessible from the internet.
+All Redshift customers have been mitigated for this CVE.
+Storage Gateway has provided updated releases for all supported gateways. This update is immediately available for a manual update through the AWS Console and API. This update will apply automatically based on the maintenance window. We recommend that you perform a manual update now to expedite the patching of your gateway.
+AWS Cloud9 EC2 environments install Amazon Linux and Ubuntu updates automatically, but an updated kernel takes effect only after the environment restarts. After the update installs, customers should restart each environment's EC2 instance, or stop the environment and start it again. Canonical has not yet released a fixed kernel for Ubuntu. Customers using Ubuntu environments should restart them after the fixed kernel installs. Customers using AWS Cloud9 SSH environments are responsible for updating the kernel on their own servers.
+Amazon GameLift Servers has released updated Amazon Linux 2 and Amazon Linux 2023 AMIs that address this issue in all Regions. Container fleets created after November 2, 2026, 1:06 PM PST (November 2, 2026, 9:06 PM UTC), and managed EC2 fleets created after November 2, 2026, 5:55 PM PST (November 3, 2026, 1:55 AM UTC), use the updated AMIs which have mitigated this CVE. Customers using container or managed EC2 fleets created before these times should create a new fleet, move their game session traffic to it, for example by updating their game session queue destinations or aliases, and then delete the old fleet. Existing fleets continue to use the AMI they were created with and cannot be updated to mitigate this CVE preemptively for newly launched instances - recreating the fleet is the only mechanism to fully mitigate this risk. Fleets running Windows are not affected by this issue. Customers using Anywhere fleets manage their own operating system and should update the kernel and reboot, as described for Amazon EC2 above.
+Amazon GameLift Streams has released updated Ubuntu-based runtime environments that include Canonical’s fixed kernel and address this issue in all Regions. Stream groups created after November 18, 2026, 9:00 AM PST (November 18, 2026, 5:00 PM UTC) use the updated runtime environment.
+Amazon WorkSpaces Windows bundles are not affected by this issue. Linux WorkSpaces use affected Linux kernels and should be updated as fixed kernels become available from the applicable operating system vendor.
+In the default WorkSpaces configuration, Linux WorkSpaces do not accept inbound connections from outside the WorkSpace, and the default WorkSpaces security group allows no inbound access. Customer impact increases if customers have opened inbound ports to Linux WorkSpaces, such as SSH, or run their own TCP services, especially MPTCP-enabled services.
+Amazon WorkSpaces Personal instances with Amazon Linux 2 can receive the fixed Amazon Linux kernel through existing WorkSpaces maintenance mechanisms. Customers should ensure Linux WorkSpaces can reach their operating system update repositories and should restart WorkSpaces after fixed kernels are installed so the updated kernel is active.
+Amazon WorkSpaces Applications fleets and image builders with Amazon Linux 2 can receive the fixed Amazon Linux kernel by creating an updated image through the AWS CLI or SDK, or by launching and updating an existing image builder or image, and then creating a new image from that. In both cases, customers should finish by updating their fleets to use the new image.
+For third-party Linux distributions such as Ubuntu, Red Hat Enterprise Linux, and Rocky Linux, fixed kernel availability depends on the respective operating system vendor. Customers should monitor their vendor's advisories and apply updates when available. On Amazon WorkSpaces Personal instances running Ubuntu, installing a fixed kernel may not protect the running WorkSpace until the WorkSpace is restarted, unless the vendor provides an applicable livepatch that is installed and active.
+AutoStop WorkSpaces that are stopped are not running and cannot be affected while stopped; they will need to install updates and restart after they next start or during their maintenance window. Customers who disabled maintenance mode or restrict repository access should verify that updates are being applied.
+Newly provisioned Linux WorkSpaces Personal instances install available operating system updates during provisioning. After fixed kernels are available from the relevant OS repository, newly created Linux WorkSpaces should start with the available fixed kernel after provisioning completes.
+AWS DMS replication instances, including those that run AWS DMS Serverless replications, do not accept inbound connections from customer networks or the internet, so there is no path for an external party to send them the traffic needed to trigger this issue.
+As a defense-in-depth measure, AWS DMS will apply the patched kernel to all replication instances and to AWS DMS Serverless replications. The update will be available in all AWS Regions by November 2, 2026. AWS DMS will apply it during a weekly maintenance window, with a reboot. During the reboot, running tasks pause and resume, and tables still in full load restart. To choose when this happens, change the replication instance's maintenance window.
+To get the update sooner, check whether `aws dms describe-pending-maintenance-actions` lists an os-patch action for your replication instance. If it does, apply it now. This reboots the instance right away:
+Amazon MQ has released an updated host image with the patched kernel for Amazon MQ for RabbitMQ and Amazon MQ for ActiveMQ. Brokers created after November 2, 2026, 12:16 UTC use the patched kernel. Existing brokers are updated automatically during their next scheduled maintenance window, and no customer action is required. To apply the update sooner, change the broker's maintenance window to an earlier time. Rebooting a broker does not apply this update. For more information, see Scheduling the maintenance window for an Amazon MQ broker.
+CodeBuild Linux build hosts run affected kernel versions. The kernel belongs to the build host, not the build image, so all Linux builds are affected whatever image they use.
+You don't need to change build images or buildspecs. To check which kernel a build ran on, add uname -r to your buildspec.
+AWS Deep Learning AMI (DLAMI)
+                     
+                   Amazon Linux 2023 DLAMIs: Updated DLAMIs with the patched kernel (kernel6.12 6.12.113-138.209) have been released. For details, see the DLAMI release notes (for example, AWS Deep Learning Base GPU AMI (Amazon Linux 2023)). Launch new instances from the latest Amazon Linux 2023 DLAMI. To update existing instances, update the kernel and reboot:
+Ubuntu 22.04 and 26.04 DLAMIs: Updated DLAMIs with Canonical's fixed kernels are rolling out and will be available in all Regions soon. Launch new instances from the latest Ubuntu 22.04 or 26.04 DLAMI.
+Ubuntu 24.04 DLAMIs: Updated DLAMIs are not yet available. We will release updated Ubuntu 24.04 DLAMIs after Canonical's fixed kernel is available, and we will update this bulletin when they are released.
+AWS PCS has patched the Slurm controllers of all PCS clusters as of November 1, 2026. No customer action is required for the controllers.
+Customers are responsible for updating the kernel on the instances in their compute node groups, including login nodes. AWS PCS released updated PCS sample AMIs for Amazon Linux 2023 (x86_64 and arm64) on October 29, 2026 that include the patched kernel. These AMIs are named in the form aws-pcs-sample_ami-al2023-arm64-<timestamp> and aws-pcs-sample_ami-al2023-x86_64-<timestamp>. See Amazon Machine Images (AMIs) for AWS PCS for more information on AMIs for PCS.
+Customers using the PCS sample AMIs should update their compute node groups to use the latest sample AMI. Customers using their own AMIs should rebuild them with the patched kernel, or update the kernel on running instances and reboot. To reboot compute nodes without losing EC2 capacity, use Slurm's scontrol reboot command as described in Reboot a compute node using Slurm in AWS PCS.
+The PCS-ready Deep Learning AMIs (DLAMIs) are based on Ubuntu 24.04, and Canonical has not yet released a fixed kernel for Ubuntu. AWS PCS will release updated PCS-ready DLAMIs when a patched DLAMI is available. Customers using Ubuntu-based AMIs should apply the interim steps provided below until a patched kernel for Ubuntu is released.
+The patch for affected Amazon FSx file systems is available worldwide as of November 12, 2026, 16:00 UTC. New file systems launched after this time include the patch. Existing file systems will be patched automatically during their next weekly maintenance window. No customer action is required. To apply the patch sooner, you can change your file system’s maintenance window to an earlier time.
+ServiceAmazon OpenSearch Service domains run Linux kernel versions that are affected by CVE-2026-98432. AWS has deployed a mitigation that blocks the traffic needed to trigger this issue. It covers all Amazon OpenSearch Service domains, including new and replaced nodes, and you don’t need to do anything for it to work.
+Amazon OpenSearch Service software version R20261119 fully fixes the issue by replacing the kernel with a patched version (kernel-5.15.222-158.256.amzn2). R20261119 will be available by November 30, 2026. All current service software releases, including R20260720, R20261023, R20250403 and their patch versions, include an affected kernel. When R20261119 is available, we recommend that you update the service software on your domains. See details.
+Disable MPTCP by setting the kernel parameter `net.mptcp.enabled=0`, or set `GODEBUG=multipathtcp=0` for applications built with Go 1.24 or later. This step reduces the conditions for running code on a host, but it does not resolve the issue. Updating the kernel and rebooting resolves the issue.
+Customers can disable IP Options to mitigate this with an IP tables rule. An example is provided below:
+This rule does not persist across reboots unless saved with your distribution's tooling. Amazon Linux 2023 does not include iptables by default.
+AWS Network Firewall customers can mitigate by adding the following stateful rule, which drops IPv4 packets that carry IP options. Use a SID that isn't already used in their rule groups:
+Your firewall policy must use strict rule order. Give this rule group a lower priority number than your allow rule groups. Traffic that your stateless rules pass skips this rule.
+If your policy uses default order, create a new strict-order policy and recreate your stateful rule groups in strict order. Then switch your firewall to the new policy. This changes how all your rules are evaluated and can interrupt existing connections, so test it first and monitor after the change.
+As an additional defense-in-depth measure, AWS is applying network-level protections related to this issue. These protections do not replace the recommended mitigations for this issue and we recommend customers continue to apply the guidance in this bulletin.
+Please email aws-security@amazon.com with any security questions or concerns.
+
+
+Source: https://aws.amazon.com/security/security-bulletins/2026-190-aws/
+Title: PHP Foundation Security Releases – November 19, 2026
+AWS is the world's most comprehensive cloud, enabling organizations to accelerate innovation, reduce costs, and scale more efficiently
+Migrate to modernize → Modernize to unlock data → unlock data to run AI
+Get started with one of these featured services or browse all
+From startups to enterprises, find AWS solutions scaled to your needs. Access tailored resources, pricing models, and support levels.
+Bulletin ID: 2026-190-AWSScope: AWSContent Type: Important (requires attention)Publication Date: 11/19/2026 10:00 AM PST
+AWS is aware of security releases that the PHP Foundation published on November 19, 2026. PHP versions 8.2.36, 8.3.37, 8.4.28, and 8.5.13 address 17 issues across the PHP 8.2, 8.3, 8.4, and 8.5 branches. The issues are in the following components:
+Under specific conditions, some of these issues could allow a remote, unauthenticated third party to cause a PHP process to stop responding, access process memory, or run code in the context of the affected PHP process.
+PHP 8.1 and earlier have reached end of life and won't receive these fixes. Some of these issues affect those releases, including CVE-2026-129289. If you run PHP 8.1 or earlier, we recommend that you move to a supported PHP branch.
+Patching the affected software remains the only complete fix and should be the first priority. We will update this bulletin as more information becomes available.
+Amazon Linux: Updated PHP packages that address the CVEs in this bulletin are available for Amazon Linux 2023 in all AWS Regions. Updated packages for Amazon Linux 2 and the Amazon Linux 2027 Preview are being released, and we will update this bulletin when they are available. Amazon Linux 2023: php8.2-8.2.36-1.amzn2023.0.1 (ALAS2023-2026-3504), php8.3-8.3.37-1.amzn2023.0.1 (ALAS2023-2026-3505), php8.4-8.4.28-1.amzn2023.0.1 (ALAS2023-2026-3507), php8.5-8.5.13-1.amzn2023.0.1 (ALAS2023-2026-3506) To update Amazon Linux 2023, run the command for the PHP version you have installed: sudo dnf upgrade --releasever=latest php8.2-8.2.36-1.amzn2023.0.1 sudo dnf upgrade --releasever=latest php8.3-8.3.37-1.amzn2023.0.1 sudo dnf upgrade --releasever=latest php8.4-8.4.28-1.amzn2023.0.1 sudo dnf upgrade --releasever=latest php8.5-8.5.13-1.amzn2023.0.1 If you lock Amazon Linux 2023 to a release version, use release 2023.12.20261119.0 or later. After updating, restart the services that run PHP, such as php-fpm or httpd (for example, sudo systemctl restart php-fpm). A reboot is not required. The advisories are in the repository metadata, so dnf upgrade --security and --advisory find these updates. The metadata does not yet list these CVE IDs; until a later update adds them, CVE-based filters such as --cve and scanners that map fixes by CVE may report these CVEs as unfixed. Amazon Linux Explore shows the current fix status for each CVE, including the Critical CVE-2026-129289, CVE-2026-115560 and CVE-2026-129474.
+AWS Elastic Beanstalk: Customers using managed platform updates will receive the updated platform during their configured maintenance window. Other customers should update their environments to the latest PHP platform version.
+Amazon Lightsail: Customers running PHP on existing Lightsail instances are responsible for updating PHP on those instances.
+Amazon EC2, Amazon ECS, Amazon EKS, and AWS Fargate: Customers who run PHP on their own instances or in container images are responsible for updating PHP. If you use Amazon Linux, update as described above. If you use another distribution or build PHP from source, follow your provider's guidance or upgrade to the fixed release for your PHP branch. Restart PHP services, or rebuild and redeploy container images, for the update to take effect.
+AWS Lambda: Lambda doesn't provide a managed PHP runtime. Customers using PHP in a custom runtime or container image are responsible for updating PHP and redeploying their functions.
+If you use session upload progress, confirm that all applications and pools that share a session store use the same session.serialize_handler setting. The fixed releases disable session upload progress by default and reject runtime changes to session serialization settings while upload progress is active. They do not enforce matching serializers across separate configurations. If you re-enable session upload progress, review your php.ini files, PHP-FPM pool configurations, virtual host overrides, and command-line jobs to confirm that the serializer settings match.
+If you run PHP 8.5, confirm that your production php.ini sets zend.exception_ignore_args=1. This is the value recommended in php.ini-production, and it prevents one of the addressed issues from being reached.
+If you maintain forked or derivative PHP code, confirm that it includes these fixes.
+If you use AWS WAF, we have released version 2.6 of the PHP Managed Rule Group with rules that help protect against attempts to leverage two of these issues. We also provide additional guidance on the five issues for which we are not providing managed rule group. Patching the affected software remains the only complete fix and should be the first priority.
+These rules provide protection based on leveraging techniques either observed by our world-wide threat monitoring systems, or reproduced in a test environment by our threat research team. They detect the request patterns we reproduced, but may not detect every issue path or payload variation.
+The new rules are initially available in Count mode because they can also block intended traffic. The risk of intended traffic blockage depends on characteristic of your application. We recommend that before switching to Block, leave the rules in Count mode and review their matches using CloudWatch metrics, sampled requests, or AWS WAF logs. This helps confirm that the rules will not block intended requests for your application. To block traffic pin your web ACL to version 2.6 and change the action of the new rules from Count to Block.
+CVE-2026-115560 - CVSS 9.2 [Use PHPUploadProgressSerializedObject_BODY]
+AWS WAF can help mitigate CVE-2026-115560 by detecting unexpected serialized-object syntax in PHP upload-progress values and multipart file metadata. Although patterns are unusual in conventional upload identifiers and filenames, custom applications may still accept such patterns. For this reason we deployed this rule in count mode. Coverage depends on request parsing, field configuration and body inspection limits. Apply PHP security updates, disable unused session upload progress, and ensure all applications sharing session data use the same session serialization format.
+CVE-2026-129289 - CVSS 9.2 [Use PHPFPMSmuggling_BODY]
+AWS WAF can help mitigate CVE-2026-129289 by detecting length-encoded FastCGI parameter names embedded in HTTP request bodies, which may indicate attempts to leverage requests into PHP-FPM (FastCGI Process Manager). Although these byte sequences are unusual in ordinary application traffic, they may match some intended uploads containing FastCGI captures. For this reason we deployed this rule in count mode. Use this defense-in-depth control alongside PHP security updates or disabling FastCGI connection reuse.
+CVE-2026-129182 - CVSS 9.2 [No managed rule available]
+For CVE-2026-129182, the anomalous attempts may be indistinguishable from intended traffic because the issue depends on PHP shutdown settings and worker state. The available data does not support a high confidence WAF rule. Apply PHP security updates and restart affected workers. Until patched, review the relevant server settings and set fatal_error_backtraces=0 through effective administrative configuration.
+CVE-2026-129474 - CVSS 9.2 [No managed rule available]
+For CVE-2026-129474, the anomalous attempts may include valid JSON and whitespace that may appear in intended requests. Its effect depends on application memory usage, magic-method execution and PHP configuration, therefore the available data does not support a high confidence WAF rule. Upgrade to PHP 8.5.13 or later. Until patched, set zend.exception_ignore_args=1 or fatal_error_backtraces=0 in the affected PHP workers and restart them.
+CVE-2026-129481 - CVSS 9.2 [No managed rule available]
+For CVE-2026-129481, the combination of a stale PHP worker state caused by a failed session clean up and subsequent requests to the same PHP worker, may result in memory corruption. The condition depends on application behavior and worker history, so the available data does not support a high confidence WAF rule. Upgrade to PHP 8.3.37, 8.4.28, 8.5.13 or a later release for your branch, and restart affected workers. Until patched, setting pm.max_requests=1 and restarting PHP-FPM workers prevents the demonstrated cross-request sequence at a performance cost.
+CVE-2026-126714 - CVSS 9.2 [No managed rule available]
+For CVE-2026-126714, the anomalous payload can look like ordinary serialized data, and the session updates and reads that follow look like normal traffic. Leveraging this issue also depends on a session-file write being interrupted on the server, which a WAF may not reliably detect from the request. For these reasons, a high-confidence WAF rule is not viable, and the fix is to upgrade to PHP 8.2.36, 8.3.37, 8.4.28, 8.5.13 or a later release for your branch. For extra hardening, turn off session upload-progress tracking if you don't use it (normal file uploads keep working).
+CVE-2026-129496 - CVSS 9.2 [No managed rule available]
+For CVE-2026-129496, requests that exceed PHP input limits and some malformed uploads can produce the diagnostics logs that trigger the issue. These request patterns also occur in intended traffic and are not distinctive enough for a high-confidence WAF rule. Upgrade to PHP 8.2.36, 8.3.37, 8.4.28, 8.5.13, or later. Until patched, correct the startup diagnostics and restart the PHP master and all workers, or use a logging destination such as syslog that avoids the affected timestamp-formatting path.
+Please email aws-security@amazon.com with any s ecurity questions or concerns.
+
+
+Source: https://aws.amazon.com/security/security-bulletins/rss/feed/
+Title: Latest Bulletins - aws.amazon.com
+Read our latest security bulletins here.
+
+
